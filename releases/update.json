@@ -10,12 +10,12 @@
       "notes": "Versione consigliata di Rivela 360 (beta 9, provata sulle auto dei tester): vista 360\u00b0, vista 3D, auto vista dall'alto negli 8 colori con tetto nero o in tinta, linee d'ingombro, sensori, traffico trasversale, autolavaggio, registrazione. Resta una versione sperimentale: leggi le avvertenze e usala con cautela."
     },
     "beta": {
-      "versionCode": 27003,
-      "versionName": "2.70 beta 3",
-      "file": "releases/Rivela360-v2.70-beta3.apk",
-      "sha256": "ec1bee291c4f60d873a25662ed0d9cf372a267ddadb66e1a19db80bc76bb208a",
-      "size": 3337461,
-      "notes": "2.70 beta 3: nuova auto trasparente (prova): sotto l'auto si vede l'asfalto visto un attimo prima dalle telecamere, solo fino a 7 km/h (torna sotto i 5). Invio facoltativo e anonimo del rapporto di diagnosi, spento di serie. Correzione: il tasto della vista ruote non tiene pi\u00f9 aperta l'app in P o N quando si \u00e8 aperta da sola. Versione sperimentale: usare con cautela."
+      "versionCode": 27005,
+      "versionName": "2.70 beta 5",
+      "file": "releases/Rivela360-v2.70-beta5.apk",
+      "sha256": "e6dfbaade358d83db9c7b6723d8da0a07163f604755e16af74d8349891740ff3",
+      "size": 3386701,
+      "notes": "2.70 beta 5: videosorveglianza con MG4 Control (l'app di Paul): mentre MG4 Control fa la guardia all'auto, Rivela registra le quattro telecamere con data, ora, posizione GPS e la scritta Rivela 360; i video si guardano in Impostazioni \u203a Videosorveglianza. Le registrazioni normali hanno la scritta Rivela 360 e la velocit\u00e0. Le finestre della vista ruote si spostano e si ingrandiscono. Riquadro \u00abOffrimi un caff\u00e8\u00bb con codice QR (Rivela 360 resta gratuita). Alla prima apertura Rivela chiede se inviare i rapporti di diagnosi anonimi. Correzioni: niente pi\u00f9 \u00abImmagine non disponibile\u00bb dopo un avvio a freddo in retromarcia; niente pi\u00f9 registrazioni vuote a 0 kB. Versione sperimentale: usare con cautela."
     }
   }
 }
