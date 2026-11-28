@@ -49,9 +49,10 @@
 - **Vista della telecamera Originale o Panoramica**, scelta per ogni telecamera: la Panoramica ha linee dritte e niente angoli neri.
 - **Apertura automatica** in retromarcia e con le frecce, con velocità di apertura e chiusura regolabili.
 - **Rete di sicurezza**: se in retromarcia l'immagine non arriva entro 2,5 secondi, si apre la 360 di serie.
-- **Foto, video e registrazione automatica delle manovre**, anche su chiavetta USB.
+- **Foto, video e registrazione automatica delle manovre**, anche su chiavetta USB; i video hanno la scritta Rivela 360 e la velocità dell'auto.
 - **Spiegazioni animate** nelle impostazioni (pulsante «i») e **aggiornamenti via rete** da questa pagina.
 - **Compatibile con MG4-360-Camera-App** di jamakr4: quando Rivela apre le telecamere chiede all'altra app di lasciarle e gliele restituisce alla chiusura.
+- **Videosorveglianza con [MG4 Control](https://github.com/SliDeeN/MG4Control)**: quando la sorveglianza di MG4 Control è attiva, Rivela registra le 4 telecamere sulla chiavetta USB.
 - Lingue: italiano, inglese, tedesco, francese, spagnolo e ceco.
 
 ## Come si usa
@@ -127,6 +128,9 @@ Con la **freccia**, a bassa velocità, l'app mostra la telecamera di quel lato. 
 
 ![Telecamera anteriore in marcia avanti](immagini/guida-marcia-avanti.jpg)
 
+### Videosorveglianza (MG4 Control)
+La sorveglianza dell'auto parcheggiata si avvia da **[MG4 Control](https://github.com/SliDeeN/MG4Control)**, l'app di **Paul (SliDeeN)**: *Custode dell'auto › Telecamera di sorveglianza*. Mentre è attiva, Rivela registra le **4 telecamere in sottofondo** (lo schermo resta a MG4 Control), in un video diviso in quattro con data, ora, posizione GPS e il marchio Rivela 360, a pezzi da 5 minuti, nella cartella `MG4-360/surveillance` della chiavetta USB (senza chiavetta nella memoria interna). In Rivela: *Impostazioni › Generali › Videosorveglianza* per accenderla o spegnerla, vedere l'ultima registrazione e aprire i video.
+
 ### Impostazioni
 Si aprono dall'**ingranaggio** in basso a sinistra e sono divise in otto schede. Le cose più utili:
 
@@ -173,6 +177,7 @@ L'app controlla gli aggiornamenti da questa repository (Impostazioni › Aggiorn
 ## Freeware e donazioni
 **Rivela 360 è freeware**: si scarica e si usa gratis, senza pubblicità, senza funzioni a pagamento e senza registrazione. Non è open source (il codice non è pubblicato).
 Se ti è utile e vuoi sostenere il lavoro, puoi **offrirmi un caffè** su Ko-fi (o con PayPal): è una donazione libera e facoltativa. Non dà diritto a nulla in più: nessuna funzione extra, nessun supporto garantito, nessuna priorità.
+Dalla 2.70 beta 5 il riquadro «Offrimi un caffè» è anche nell'app (finestra delle novità e Impostazioni › Aggiornamenti), con un codice QR da inquadrare con il telefono.
 
 <p align="center"><a href="https://ko-fi.com/rivela360"><img alt="Offrimi un caffè su Ko-fi" src="https://img.shields.io/badge/☕%20Offrimi%20un%20caffè-Ko--fi-ff5e5b?logo=kofi&logoColor=white&style=for-the-badge"></a> <a href="https://www.paypal.me/anegri18"><img alt="Dona con PayPal" src="https://img.shields.io/badge/Dona-PayPal-0070ba?logo=paypal&logoColor=white&style=for-the-badge"></a></p>
 
@@ -182,6 +187,7 @@ Testo completo delle condizioni: [**LICENSE**](LICENSE).
 - **Rivela 360** è gratuita per uso personale e non commerciale. Il codice non è pubblicato. Non è consentito venderla né distribuirla a pagamento.
 - **Modello 3D dell'auto**: «[2025 MG MG4 (GLB)(mgmotor.com.mx)](https://sketchfab.com/3d-models/2025-mg-mg4-glbmgmotorcommx-ee2e3b0e1a7b481cb2c08e6fc6d2ed9e)» di **MattDoesBlender** (Sketchfab), licenza [**CC BY-NC-SA 4.0**](https://creativecommons.org/licenses/by-nc-sa/4.0/). I file `car3d-pub-*.bin` sono versioni **modificate**: semplificate (da circa 1,1 milioni a circa 430.000–550.000 triangoli), divise in gruppi e riordinate per la scheda grafica, con la carrozzeria ricolorata, gli interni tolti e i loghi del costruttore e le targhe rimossi. I cerchi X-Power sono quelli del modello, con le pinze dei freni colorate; per Luxury/Trophy 18″ e Luxury MY22 17″ il cerchio è un'immagine applicata sul disco, con il coprimozzo senza logo e gomme in proporzione. Anche le immagini dell'auto vista dall'alto usate dall'app sono ricavate da questo modello. Sono distribuite con la stessa licenza: solo uso non commerciale, con questa attribuzione.
 - **Vista ruote**: idea da [MG4-360-Camera-App](https://github.com/jamakr4/MG4-360-Camera-App) di **jamakr4**, con il suo permesso. Il codice è nostro. Anche la collaborazione tra le due app sulle telecamere (Release/Resume) è nata con lui.
+- **Videosorveglianza**: avvio e arresto della registrazione da [MG4 Control](https://github.com/SliDeeN/MG4Control) di **Paul (SliDeeN)**, con i comandi che ha descritto per le app fotocamera compatibili. Il codice di Rivela è nostro.
 - **Caratteri**: Exo 2, Chakra Petch e Orbitron, con licenza SIL Open Font License 1.1.
 - L'app non contiene né usa immagini o testi dell'app di serie: auto vista dall'alto, icone e avvisi sono disegnati da noi. Legge dall'auto solo i dati che servono a funzionare (telecamere, marcia, sterzo, sensori, calibrazione).
 - MG, MG4 e SAIC sono marchi dei rispettivi proprietari, citati solo per indicare la compatibilità.

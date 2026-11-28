@@ -49,9 +49,10 @@
 - **Original or Panoramic camera view**, chosen per camera: Panoramic has straight lines and no black corners.
 - **Automatic opening** in reverse and with the indicators, with adjustable opening and closing speeds.
 - **Safety net**: if the image does not arrive within 2.5 seconds in reverse, the stock 360 opens.
-- **Photos, videos and automatic recording of manoeuvres**, also to a USB stick.
+- **Photos, videos and automatic recording of manoeuvres**, also to a USB stick; videos show the Rivela 360 mark and the car's speed.
 - **Animated explanations** in the settings ("i" button) and **over-the-air updates** from this page.
 - **Works with MG4-360-Camera-App** by jamakr4: when Rivela opens the cameras it asks the other app to release them and hands them back when it closes.
+- **Video surveillance with [MG4 Control](https://github.com/SliDeeN/MG4Control)**: while MG4 Control's surveillance is on, Rivela records the 4 cameras to the USB stick.
 - Languages: English, Italian, German, French, Spanish and Czech.
 
 ## How to use it
@@ -127,6 +128,9 @@ With the **indicator** on, at low speed, the app shows the camera on that side. 
 
 ![Front camera driving forward](immagini/guida-marcia-avanti.jpg)
 
+### Video surveillance (MG4 Control)
+Parked-car surveillance is started from **[MG4 Control](https://github.com/SliDeeN/MG4Control)**, the app by **Paul (SliDeeN)**: *Car guardian › Surveillance camera*. While it is on, Rivela records the **4 cameras in the background** (the screen stays with MG4 Control), in one video split into four with date, time, GPS position and the Rivela 360 mark, in 5-minute files, in the `MG4-360/surveillance` folder of the USB stick (without a stick, in the internal memory). In Rivela: *Settings › General › Video surveillance* to turn it on or off, see the last recording and open the videos.
+
 ### Settings
 They open from the **gear** at the bottom left and are split into eight tabs. The most useful things:
 
@@ -173,6 +177,7 @@ The app checks for updates from this repository (Settings › Updates). The list
 ## Freeware and donations
 **Rivela 360 is freeware**: free to download and use, with no ads, no paid features and no sign-up. It is not open source (the code is not published).
 If it is useful to you and you want to support the work, you can **buy me a coffee** on Ko-fi (or via PayPal): it is a free, optional donation. It entitles you to nothing extra: no extra features, no guaranteed support, no priority.
+Since 2.70 beta 5 the «Buy me a coffee» box is also in the app (what's new window and Settings › Updates), with a QR code to scan with your phone.
 
 <p align="center"><a href="https://ko-fi.com/rivela360"><img alt="Buy me a coffee on Ko-fi" src="https://img.shields.io/badge/☕%20Buy%20me%20a%20coffee-Ko--fi-ff5e5b?logo=kofi&logoColor=white&style=for-the-badge"></a> <a href="https://www.paypal.me/anegri18"><img alt="Donate with PayPal" src="https://img.shields.io/badge/Donate-PayPal-0070ba?logo=paypal&logoColor=white&style=for-the-badge"></a></p>
 
@@ -182,6 +187,7 @@ Full text of the terms: [**LICENSE**](LICENSE).
 - **Rivela 360** is free for personal, non-commercial use. The source code is not published. Selling it or distributing it for a fee is not allowed.
 - **3D car model**: "[2025 MG MG4 (GLB)(mgmotor.com.mx)](https://sketchfab.com/3d-models/2025-mg-mg4-glbmgmotorcommx-ee2e3b0e1a7b481cb2c08e6fc6d2ed9e)" by **MattDoesBlender** (Sketchfab), licensed [**CC BY-NC-SA 4.0**](https://creativecommons.org/licenses/by-nc-sa/4.0/). The `car3d-pub-*.bin` files are **modified** versions: simplified (from about 1.1 million to about 430,000–550,000 triangles), split into groups and reordered for the graphics chip, with the bodywork recoloured, the interior removed, and manufacturer logos and number plates removed. The X-Power wheels are the model's own, with coloured brake calipers; for Luxury/Trophy 18″ and Luxury MY22 17″ the rim is an image applied to the wheel disc, with a logo-free centre cap and tyres in proportion. The top-view car images used by the app are also rendered from this model. They are distributed under the same license: non-commercial use only, with this attribution.
 - **Wheel view**: idea from [MG4-360-Camera-App](https://github.com/jamakr4/MG4-360-Camera-App) by **jamakr4**, with his permission. The code is our own. The camera hand-over between the two apps (Release/Resume) was also developed with him.
+- **Video surveillance**: recording is started and stopped by [MG4 Control](https://github.com/SliDeeN/MG4Control) by **Paul (SliDeeN)**, using the commands described for compatible camera apps. Rivela's code is our own.
 - **Fonts**: Exo 2, Chakra Petch and Orbitron, under the SIL Open Font License 1.1.
 - The app neither contains nor uses images or text from the stock app: the top-view car, icons and warnings are our own. It only reads from the car the data it needs to work (cameras, gear, steering, sensors, calibration).
 - MG, MG4 and SAIC are trademarks of their respective owners, mentioned only to indicate compatibility.
