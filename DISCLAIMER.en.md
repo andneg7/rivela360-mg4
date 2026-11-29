@@ -26,4 +26,6 @@ By tapping "I have read and accept" you confirm that you have read and accepted 
 
 ---
 
-**Sending diagnostic reports** (from 2.70 beta 3, *Settings › Diagnostics*). It is optional and off by default. If you turn it on, Rivela sends the developer a technical report without position, photos, videos, number plate, VIN or personal data, linked only to a random code. You can turn it off at any time; the full file always stays on your USB stick.
+**Sending diagnostic reports** (from 2.70 beta 3, *Settings › Diagnostics*). It is optional and off by default. If you turn it on, Rivela sends the developer a technical report without position, photos, videos, number plate, VIN or personal data, linked only to a random code. You can turn it off at any time; the full file always stays on your USB stick. From 2.70 beta 6 you can also let the report be sent by itself when there is a problem (*Send automatically when there is a problem*, off by default, at most 3 a day, same content).
+
+**Telegram photos and live view during video surveillance** (from 2.70 beta 6, on test). They only work if you put the `telegram.txt` or `diretta.txt` files on the USB stick yourself. Photos go straight from your car to **your own** Telegram bot and the live view stays inside your home Wi-Fi: they do not go through the developer. The cameras can film people, cars and number plates on the street: you are responsible for how you use and keep the images, under the privacy laws of your country. Keep the bot token and the live-view password secret.

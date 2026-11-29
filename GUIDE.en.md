@@ -55,6 +55,22 @@ No stable version has been released yet: for now both channels point to the same
 - *Settings › Updates › Check for updates*: the app checks this repository and offers the new version.
 - Or download the new APK from [`releases/`](releases/) and install it as above: it installs over the old one, without losing your settings.
 
+## Telegram photos and live view (video surveillance)
+On test from 2.70 beta 6. It works during [MG4 Control](https://github.com/SliDeeN/MG4Control)'s video surveillance. The head unit needs internet: home Wi-Fi, a phone hotspot or a box/router with its own SIM (the car's SIM cannot be used by apps).
+
+**Telegram photos**
+1. In Telegram look for **@BotFather**, write `/newbot` and choose a name and a username ending in `bot`. BotFather gives you a **token** (like `1234567890:AAH...`): do not give it to anyone.
+2. Open your bot and press **Start** (`/start`).
+3. On the USB stick, folder `MG4-360`, create the file `telegram.txt` with the line `token=your-token`. Optional, below: `ogni=10` (a photo every 10 minutes; `ogni=0` = only when you ask).
+4. Start surveillance from MG4 Control: the first time the car pairs with the chat that wrote `/start` and answers that the phone is paired. Then alerts and photos arrive. Write `/foto` (or `/photo`) for a photo now, `/stato` (or `/status`) for the status.
+
+The token stays in your car and photos go straight to Telegram. A photo is about 200 KB. To remove everything, delete `telegram.txt`.
+
+**Live view on your home Wi-Fi**
+1. On the USB stick, folder `MG4-360`, create the file `diretta.txt` with the line `password=a-password` (at least 6 characters: letters, numbers, dot, dash).
+2. With surveillance on and the car on your home Wi-Fi, write `/diretta` (or `/live`) to the bot: you get a link like `http://192.168.1.50:8360/?k=a-password`.
+3. Open it in the browser of a phone on **the same Wi-Fi** (or in VLC: `.../video?k=...`). At most 2 phones at once; it does not work from outside your home.
+
 ## Reporting a problem
 1. *Settings › Tests and advanced › Diagnostics › Save and send diagnostic logs*.
 2. The file is in `Download/MG4-360-log` (car storage).

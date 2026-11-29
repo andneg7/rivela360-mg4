@@ -29,7 +29,11 @@ for name, ch in d.get("channels", {}).items():
         fail(f"[{name}] versionName non valido: {ch.get('versionName')!r}")
     else:
         vc = int(m.group(1)) * 10000 + int(m.group(2)) * 100 + (int(m.group(3)) if m.group(3) else 99)
-        if vc != ch.get("versionCode"):
+        # (2.70 beta 6 pubblica) una beta puo' avere un versionCode piu' alto del suo numero, nella stessa versione
+        # (es. «2.70 beta 6» = 27013, perche' il canale Test ha gia' usato 27006-27012)
+        top = int(m.group(1)) * 10000 + int(m.group(2)) * 100 + 98
+        got = ch.get("versionCode")
+        if not (vc == got or (m.group(3) and isinstance(got, int) and vc < got <= top)):
             fail(f"[{name}] versionCode {ch.get('versionCode')} non corrisponde a «{ch['versionName']}» (atteso {vc})")
     if not ch.get("notes"):
         fail(f"[{name}] notes vuote")

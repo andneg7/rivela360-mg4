@@ -131,6 +131,8 @@ With the **indicator** on, at low speed, the app shows the camera on that side. 
 ### Video surveillance (MG4 Control)
 Parked-car surveillance is started from **[MG4 Control](https://github.com/SliDeeN/MG4Control)**, the app by **Paul (SliDeeN)**: *Car guardian › Surveillance camera*. While it is on, Rivela records the **4 cameras in the background** (the screen stays with MG4 Control), in one video split into four with date, time, GPS position and the Rivela 360 mark, in 5-minute files, in the `MG4-360/surveillance` folder of the USB stick (without a stick, in the internal memory). In Rivela: *Settings › General › Video surveillance* to turn it on or off, see the last recording and open the videos.
 
+From 2.70 beta 6 you choose the **video quality** (Low, Medium, High) and the **frames per second** (10, 15, 25), with the space they take; Rivela shows the free space on the USB stick and the hours of recording left, and when the stick is full it stops (standard) or **deletes the oldest videos**, like a dashcam. On test: **photos of the 4 cameras on your Telegram** and **live view on your home Wi-Fi** (instructions in the [guide](GUIDE.en.md#telegram-photos-and-live-view-video-surveillance)).
+
 ### Settings
 They open from the **gear** at the bottom left and are split into eight tabs. The most useful things:
 

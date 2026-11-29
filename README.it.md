@@ -131,6 +131,8 @@ Con la **freccia**, a bassa velocità, l'app mostra la telecamera di quel lato. 
 ### Videosorveglianza (MG4 Control)
 La sorveglianza dell'auto parcheggiata si avvia da **[MG4 Control](https://github.com/SliDeeN/MG4Control)**, l'app di **Paul (SliDeeN)**: *Custode dell'auto › Telecamera di sorveglianza*. Mentre è attiva, Rivela registra le **4 telecamere in sottofondo** (lo schermo resta a MG4 Control), in un video diviso in quattro con data, ora, posizione GPS e il marchio Rivela 360, a pezzi da 5 minuti, nella cartella `MG4-360/surveillance` della chiavetta USB (senza chiavetta nella memoria interna). In Rivela: *Impostazioni › Generali › Videosorveglianza* per accenderla o spegnerla, vedere l'ultima registrazione e aprire i video.
 
+Dalla 2.70 beta 6 si sceglie la **qualità del video** (Bassa, Media, Alta) e i **fotogrammi al secondo** (10, 15, 25), con lo spazio che occupano; Rivela mostra lo spazio libero sulla chiavetta e le ore di registrazione che restano, e quando la chiavetta è piena si ferma (di serie) o **cancella i video più vecchi**, come una dashcam. In prova: **foto delle 4 telecamere sul tuo Telegram** e **diretta sul Wi-Fi di casa** (istruzioni nella [guida](GUIDA.md#foto-su-telegram-e-diretta-videosorveglianza)).
+
 ### Impostazioni
 Si aprono dall'**ingranaggio** in basso a sinistra e sono divise in otto schede. Le cose più utili:
 

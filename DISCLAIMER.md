@@ -26,4 +26,6 @@ Toccando «Ho letto e accetto» confermi di aver letto e accettato queste condiz
 
 ---
 
-**Invio dei rapporti di diagnosi** (dalla 2.70 beta 3, *Impostazioni › Diagnosi*). È facoltativo e spento di serie. Se lo attivi, Rivela manda allo sviluppatore un rapporto tecnico senza posizione, foto, video, targa, numero di telaio o dati personali, legato solo a un codice casuale. Puoi spegnerlo quando vuoi; il file completo resta sempre sulla tua chiavetta.
+**Invio dei rapporti di diagnosi** (dalla 2.70 beta 3, *Impostazioni › Diagnosi*). È facoltativo e spento di serie. Se lo attivi, Rivela manda allo sviluppatore un rapporto tecnico senza posizione, foto, video, targa, numero di telaio o dati personali, legato solo a un codice casuale. Puoi spegnerlo quando vuoi; il file completo resta sempre sulla tua chiavetta. Dalla 2.70 beta 6 puoi anche far partire il rapporto da solo quando c'è un problema (*Invia da solo se c'è un problema*, spento di serie, al massimo 3 al giorno, con lo stesso contenuto).
+
+**Foto su Telegram e diretta durante la videosorveglianza** (dalla 2.70 beta 6, in prova). Funzionano solo se metti tu i file `telegram.txt` o `diretta.txt` sulla chiavetta. Le foto vanno direttamente dalla tua auto al **tuo** bot Telegram e la diretta resta nella rete Wi-Fi di casa: non passano dallo sviluppatore. Le telecamere possono riprendere persone, auto e targhe su strada: sei tu responsabile di come usi e conservi le immagini, secondo le leggi sulla privacy del tuo paese. Tieni segreti il token del bot e la password della diretta.

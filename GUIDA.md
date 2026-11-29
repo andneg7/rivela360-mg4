@@ -55,6 +55,22 @@ Finora non è uscita nessuna versione stabile: per ora i due canali indicano la 
 - *Impostazioni › Aggiornamenti › Cerca aggiornamenti*: l'app controlla questa repository e propone la nuova versione.
 - Oppure scarica l'APK nuovo da [`releases/`](releases/) e installalo come sopra: si installa sopra quello vecchio, senza perdere le impostazioni.
 
+## Foto su Telegram e diretta (videosorveglianza)
+In prova dalla 2.70 beta 6. Funziona durante la videosorveglianza di [MG4 Control](https://github.com/SliDeeN/MG4Control). Serve internet nell'autoradio: Wi-Fi di casa, hotspot di un telefono o un box/router con SIM propria (la SIM dell'auto non si può usare dalle app).
+
+**Foto su Telegram**
+1. In Telegram cerca **@BotFather**, scrivi `/newbot` e scegli un nome e un nome utente che finisce con `bot`. BotFather ti dà un **token** (tipo `1234567890:AAH...`): non darlo a nessuno.
+2. Apri il tuo bot e premi **Avvia** (`/start`).
+3. Sulla chiavetta, cartella `MG4-360`, crea il file `telegram.txt` con la riga `token=il-tuo-token`. Facoltativo, sotto: `ogni=10` (una foto ogni 10 minuti; `ogni=0` = solo quando la chiedi).
+4. Avvia la sorveglianza da MG4 Control: la prima volta l'auto si abbina alla chat che ha scritto `/start` e risponde «Telefono abbinato». Poi arrivano gli avvisi e le foto. Scrivi `/foto` per una foto adesso, `/stato` per lo stato.
+
+Il token resta sulla tua auto e le foto vanno direttamente a Telegram. Una foto è circa 200 KB. Per togliere tutto cancella `telegram.txt`.
+
+**Diretta sul Wi-Fi di casa**
+1. Sulla chiavetta, cartella `MG4-360`, crea il file `diretta.txt` con la riga `password=una-password` (almeno 6 caratteri: lettere, numeri, punto, trattino).
+2. Con la sorveglianza attiva e l'auto sul Wi-Fi di casa, scrivi `/diretta` al bot: ricevi un link tipo `http://192.168.1.50:8360/?k=una-password`.
+3. Aprilo nel browser del telefono collegato **allo stesso Wi-Fi** (o in VLC: `.../video?k=...`). Al massimo 2 telefoni insieme; da fuori casa non funziona.
+
 ## Segnalare un problema
 1. *Impostazioni › Prove e avanzate › Diagnosi › Salva e invia i log di diagnosi*.
 2. Il file si trova in `Download/MG4-360-log` (memoria dell'auto).
