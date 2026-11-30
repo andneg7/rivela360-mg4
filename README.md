@@ -43,7 +43,7 @@
 - **Dynamic guide lines** that follow the steering wheel, in two styles (Classic and Modern), with marks at 1, 2 and 3 m.
 - **Parking sensors** with the distance in cm, **automatic zoom** on the obstacle and **cross-traffic** warning in reverse.
 - **3D parking sensor curtains** in the rear camera and in the 3D view: coloured curtains next to the bumper, green, yellow or red depending on the distance. You see at a glance which side the obstacle is on and how close it is.
-- **Transparent car** (test): under the car you see the road the cameras saw a moment earlier, and the car becomes see-through little by little. Works up to 7 km/h.
+- **Transparent car** (test): under the car you see the road the cameras saw a moment earlier, and the car becomes see-through little by little. Works up to 8 km/h; a slider chooses how see-through it becomes.
 - **Wheel view**: four straightened windows next to the wheels, with a red line on the edge of the car, to get close to kerbs without touching tyres and rims.
 - **Car wash mode**: two blue bands show where the front wheels will go.
 - **Original or Panoramic camera view**, chosen per camera: Panoramic has straight lines and no black corners.
@@ -77,6 +77,7 @@ Near the bumper the **sensor bars** appear, with the obstacle distance in centim
 - **Camera:** tap the area around the car you want to see: front, rear or one of the sides.
 - **Wide view:** the button at the bottom right shows more space around the car.
 - **Lens:** the lens button zooms in on the area you are interested in.
+- **Tap on the roof:** a tap on the roof of the car brings the view closer in steps (close, very close, then back to normal).
 
 ### 3D view
 The **cube** button opens the 3D view: you see the car from outside and turn it with one finger to look at it from every side. Use two fingers to get closer; very close up, the car becomes transparent and you can see what is underneath.
@@ -94,7 +95,7 @@ Normally the area under the car is black: no camera can see it. With the **trans
 
 ![Transparent car off and on (illustration): with it on, the drain cover and the lines under the car are visible](immagini/transparent-car-illustration.png)
 
-It works in the 360° view and in the 3D view. Turn it on or off with the button on the 360° view (third at top right) or in Settings › 360° view › Car, where the "i" explains it with an animation. It pauses above 7 km/h and comes back below 5.
+It works in the 360° view and in the 3D view. Turn it on or off with the button on the 360° view (third at top right) or in Settings › 360° view › Car, where the "i" explains it with an animation. It pauses above 8 km/h and comes back below 6. On the same page a slider chooses how see-through the car becomes (30–100%, default 70%).
 
 > [!CAUTION]
 > It is a **memory, not a live image**: anything that gets under the car later (a stone, an animal) is **not shown**. Never rely on this view alone.
@@ -129,7 +130,7 @@ With the **indicator** on, at low speed, the app shows the camera on that side. 
 ![Front camera driving forward](immagini/guida-marcia-avanti.jpg)
 
 ### Video surveillance (MG4 Control)
-Parked-car surveillance is started from **[MG4 Control](https://github.com/SliDeeN/MG4Control)**, the app by **Paul (SliDeeN)**: *Car guardian › Surveillance camera*. While it is on, Rivela records the **4 cameras in the background** (the screen stays with MG4 Control), in one video split into four with date, time, GPS position and the Rivela 360 mark, in 5-minute files, in the `MG4-360/surveillance` folder of the USB stick (without a stick, in the internal memory). In Rivela: *Settings › General › Video surveillance* to turn it on or off, see the last recording and open the videos.
+Parked-car surveillance is started from **[MG4 Control](https://github.com/SliDeeN/MG4Control)**, the app by **Paul (SliDeeN)**: *Car guardian › Surveillance camera*. While it is on, Rivela records the **4 cameras in the background** (the screen stays with MG4 Control), in one video split into four with date, time, GPS position and the Rivela 360 mark, in 5-minute files, in the `MG4-360/surveillance` folder of the USB stick (with «Save to USB stick only», on by default, it does not record without a stick; if you turn it off, without a stick it goes to the internal memory). In Rivela: *Settings › General › Video surveillance* to turn it on or off, see the last recording and open the videos.
 
 From 2.70 beta 6 you choose the **video quality** (Low, Medium, High) and the **frames per second** (10, 15, 25), with the space they take; Rivela shows the free space on the USB stick and the hours of recording left, and when the stick is full it stops (standard) or **deletes the oldest videos**, like a dashcam. On test: **photos of the 4 cameras on your Telegram** and **live view on your home Wi-Fi** (instructions in the [guide](GUIDE.en.md#telegram-photos-and-live-view-video-surveillance)).
 

@@ -43,7 +43,7 @@
 - **Linee dinamiche** che seguono il volante, in due stili (Classico e Moderno), con tacche a 1, 2 e 3 m.
 - **Sensori di parcheggio** con la distanza in cm, **zoom automatico** sull'ostacolo e avviso di **traffico trasversale** in retromarcia.
 - **Tende 3D dei sensori di parcheggio** nella telecamera posteriore e nella vista 3D: tende colorate vicino al paraurti, verdi, gialle o rosse secondo la distanza. Vedi a colpo d'occhio da che parte è l'ostacolo e quanto è vicino.
-- **Auto trasparente** (prova): sotto l'auto si vede l'asfalto che le telecamere hanno ripreso un attimo prima, e l'auto diventa trasparente poco alla volta. Funziona fino a 7 km/h.
+- **Auto trasparente** (prova): sotto l'auto si vede l'asfalto che le telecamere hanno ripreso un attimo prima, e l'auto diventa trasparente poco alla volta. Funziona fino a 8 km/h; un cursore sceglie quanto diventa trasparente.
 - **Vista ruote**: quattro finestre raddrizzate accanto alle ruote, con una linea rossa sul bordo dell'auto, per avvicinarsi ai marciapiedi senza toccare gomme e cerchi.
 - **Modalità autolavaggio**: due fasce azzurre mostrano dove passeranno le ruote anteriori.
 - **Vista della telecamera Originale o Panoramica**, scelta per ogni telecamera: la Panoramica ha linee dritte e niente angoli neri.
@@ -77,6 +77,7 @@ Vicino al paraurti compaiono le **barre dei sensori**, con la distanza dell'osta
 - **Telecamera:** tocca la zona intorno all'auto che vuoi vedere: davanti, dietro o uno dei lati.
 - **Vista ampia:** il pulsante in basso a destra mostra più spazio intorno all'auto.
 - **Lente:** il pulsante con la lente ingrandisce la zona che ti interessa.
+- **Tocco sul tetto:** un tocco sul tetto dell'auto avvicina la vista a passi (vicina, molto vicina, poi di nuovo normale).
 
 ### Vista 3D
 Il pulsante con il **cubo** apre la vista 3D: l'auto si vede da fuori e la giri con un dito per guardarla da ogni lato. Con due dita ti avvicini; da molto vicino l'auto diventa trasparente e si vede cosa c'è sotto.
@@ -94,7 +95,7 @@ Normalmente sotto l'auto c'è una zona nera: nessuna telecamera la vede. Con l'*
 
 ![Auto trasparente spenta e accesa (illustrazione): con la funzione accesa si vedono il tombino e le strisce sotto l'auto](immagini/auto-trasparente-illustrazione.png)
 
-Funziona nella vista 360° e nella vista 3D. Si accende e si spegne con il pulsante sulla vista 360° (il terzo in alto a destra) oppure in Impostazioni › Vista 360° › Auto, dove la «i» la spiega con un'animazione. Va in pausa sopra i 7 km/h e riprende sotto i 5.
+Funziona nella vista 360° e nella vista 3D. Si accende e si spegne con il pulsante sulla vista 360° (il terzo in alto a destra) oppure in Impostazioni › Vista 360° › Auto, dove la «i» la spiega con un'animazione. Va in pausa sopra gli 8 km/h e riprende sotto i 6. Nella stessa pagina un cursore sceglie quanto diventa trasparente l'auto (30–100%, di serie 70%).
 
 > [!CAUTION]
 > È un **ricordo, non un'immagine dal vivo**: se qualcosa finisce sotto l'auto dopo (un sasso, un animale), **non si vede**. Non fidarti solo di questa vista.
@@ -129,7 +130,7 @@ Con la **freccia**, a bassa velocità, l'app mostra la telecamera di quel lato. 
 ![Telecamera anteriore in marcia avanti](immagini/guida-marcia-avanti.jpg)
 
 ### Videosorveglianza (MG4 Control)
-La sorveglianza dell'auto parcheggiata si avvia da **[MG4 Control](https://github.com/SliDeeN/MG4Control)**, l'app di **Paul (SliDeeN)**: *Custode dell'auto › Telecamera di sorveglianza*. Mentre è attiva, Rivela registra le **4 telecamere in sottofondo** (lo schermo resta a MG4 Control), in un video diviso in quattro con data, ora, posizione GPS e il marchio Rivela 360, a pezzi da 5 minuti, nella cartella `MG4-360/surveillance` della chiavetta USB (senza chiavetta nella memoria interna). In Rivela: *Impostazioni › Generali › Videosorveglianza* per accenderla o spegnerla, vedere l'ultima registrazione e aprire i video.
+La sorveglianza dell'auto parcheggiata si avvia da **[MG4 Control](https://github.com/SliDeeN/MG4Control)**, l'app di **Paul (SliDeeN)**: *Custode dell'auto › Telecamera di sorveglianza*. Mentre è attiva, Rivela registra le **4 telecamere in sottofondo** (lo schermo resta a MG4 Control), in un video diviso in quattro con data, ora, posizione GPS e il marchio Rivela 360, a pezzi da 5 minuti, nella cartella `MG4-360/surveillance` della chiavetta USB (con «Salvataggio solo su chiavetta USB», attivo di serie, senza chiavetta non registra; se lo spegni, senza chiavetta va nella memoria interna). In Rivela: *Impostazioni › Generali › Videosorveglianza* per accenderla o spegnerla, vedere l'ultima registrazione e aprire i video.
 
 Dalla 2.70 beta 6 si sceglie la **qualità del video** (Bassa, Media, Alta) e i **fotogrammi al secondo** (10, 15, 25), con lo spazio che occupano; Rivela mostra lo spazio libero sulla chiavetta e le ore di registrazione che restano, e quando la chiavetta è piena si ferma (di serie) o **cancella i video più vecchi**, come una dashcam. In prova: **foto delle 4 telecamere sul tuo Telegram** e **diretta sul Wi-Fi di casa** (istruzioni nella [guida](GUIDA.md#foto-su-telegram-e-diretta-videosorveglianza)).
 
