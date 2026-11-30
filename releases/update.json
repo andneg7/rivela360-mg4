@@ -10,12 +10,12 @@
       "notes": "Versione consigliata di Rivela 360 (beta 9, provata sulle auto dei tester): vista 360\u00b0, vista 3D, auto vista dall'alto negli 8 colori con tetto nero o in tinta, linee d'ingombro, sensori, traffico trasversale, autolavaggio, registrazione. Resta una versione sperimentale: leggi le avvertenze e usala con cautela."
     },
     "beta": {
-      "versionCode": 27024,
-      "versionName": "2.70 beta 16",
-      "file": "releases/Rivela360-v2.70-beta16.apk",
-      "sha256": "bf03777aa2a8efeb5e07950b01824197bc6c740c38d700f801e9ac48c30c7aaf",
+      "versionCode": 27025,
+      "versionName": "2.70 beta 7",
+      "file": "releases/Rivela360-v2.70-beta7.apk",
+      "sha256": "acc812e4264f1fdec1535cd50cebf8d89180d30d6fe243bdd46cff18a7f1287c",
       "size": 3476813,
-      "notes": "2.70 beta 16: zoom sulla vista 360\u00b0 con un tocco sul tetto dell'auto; auto trasparente con cursore della trasparenza (30-100%), asfalto che non si cancella pi\u00f9 in retromarcia o con lo zoom, pausa sopra gli 8 km/h; tetto nero o in tinta anche nel 3D; con \u00abSalvataggio solo su chiavetta USB\u00bb registrazioni e sorveglianza vanno solo sulla chiavetta; bitrate nella qualit\u00e0 della sorveglianza; dal prossimo aggiornamento \u00abInstalla\u00bb senza la pagina di Android; Rivela riaccende da sola i suoi pezzi spenti da Android e, se la retromarcia non parte, torna la 360 di serie; testi pi\u00f9 tecnici in 6 lingue. Versione sperimentale: usare con cautela."
+      "notes": "2.70 beta 7: zoom sulla vista 360\u00b0 con un tocco sul tetto dell'auto; auto trasparente con cursore della trasparenza (30-100%), asfalto che non si cancella pi\u00f9 in retromarcia o con lo zoom, pausa sopra gli 8 km/h; tetto nero o in tinta anche nel 3D; con \u00abSalvataggio solo su chiavetta USB\u00bb registrazioni e sorveglianza vanno solo sulla chiavetta; bitrate nella qualit\u00e0 della sorveglianza; dal prossimo aggiornamento \u00abInstalla\u00bb senza la pagina di Android; Rivela riaccende da sola i suoi pezzi spenti da Android e, se la retromarcia non parte, torna la 360 di serie; testi pi\u00f9 tecnici in 6 lingue. Versione sperimentale: usare con cautela."
     }
   }
 }
