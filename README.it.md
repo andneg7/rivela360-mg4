@@ -53,7 +53,7 @@
 - **Spiegazioni animate** nelle impostazioni (pulsante «i») e **aggiornamenti via rete** da questa pagina.
 - **Compatibile con MG4-360-Camera-App** di jamakr4: quando Rivela apre le telecamere chiede all'altra app di lasciarle e gliele restituisce alla chiusura.
 - **Videosorveglianza con [MG4 Control](https://github.com/SliDeeN/MG4Control)**: quando la sorveglianza di MG4 Control è attiva, Rivela registra le 4 telecamere sulla chiavetta USB, anche in **modalità parcheggio** (Time-lapse + eventi).
-- **Sentinella** (prova): durante la sorveglianza, se una persona o un veicolo si avvicina all'auto arriva sul telefono una foto delle 4 telecamere. Riconoscimento con intelligenza artificiale dentro l'auto, senza internet.
+- **Sentinella** (prova): durante la sorveglianza, se una persona o un veicolo si avvicina all'auto, o se qualcuno urta l'auto, arriva sul telefono una foto delle 4 telecamere. Riconoscimento con intelligenza artificiale dentro l'auto, senza internet.
 - **Avvisi sul telefono** con **Telegram** o **ntfy**, collegati con un codice QR sullo schermo dell'auto.
 - Lingue: italiano, inglese, tedesco, francese, spagnolo e ceco.
 
@@ -138,8 +138,10 @@ La sorveglianza dell'auto parcheggiata si avvia da **[MG4 Control](https://githu
 
 Dalla 2.70 beta 6 si sceglie la **qualità del video** (Bassa, Media, Alta) e i **fotogrammi al secondo** (10, 15, 25), con lo spazio che occupano; Rivela mostra lo spazio libero sulla chiavetta e le ore di registrazione che restano, e quando la chiavetta è piena si ferma (di serie) o **cancella i video più vecchi**, come una dashcam. In prova: **foto delle 4 telecamere sul tuo Telegram** e **diretta sul Wi-Fi di casa** (istruzioni nella [guida](GUIDA.md#foto-su-telegram-e-diretta-videosorveglianza)).
 
-Novità della 2.7.1 beta 1, in *Impostazioni › Videosorveglianza*:
+Novità della 2.7.1 beta 1 e beta 3, in *Impostazioni › Videosorveglianza*:
 - **Sentinella (prova):** mentre MG4 Control sorveglia l'auto, Rivela guarda la zona intorno all'auto. Se un modello di intelligenza artificiale, che lavora dentro l'autoradio senza internet, riconosce una persona (o un veicolo, se scelto), arriva sul telefono una foto delle 4 telecamere con un riquadro arancione, il lato e l'ora. Si scelgono la distanza (1, 2 o 3 m), la sensibilità e se mandare anche una clip di 10 s. Spenta di serie. Il pulsante **«Prova Sentinella»** (solo in P) la attiva per 2 minuti, per controllare che l'avviso arrivi.
+- **Rilevamento urti (prova, 2.7.1 beta 3):** durante la sorveglianza l'accelerometro dell'autoradio viene letto 50 volte al secondo. Un colpo sull'auto sopra la soglia manda sul telefono un avviso con la foto delle 4 telecamere e registra il video a fotogrammi pieni per 30 s. Tre livelli (Bassa, Media, Alta), spento di serie. Funziona solo mentre la sorveglianza tiene acceso l'autoradio.
+- **Attesa prima degli avvisi (2.7.1 beta 3):** 30 s, 1 min (di serie), 2 o 5 min dall'avvio della sorveglianza, per la Sentinella e per gli urti: il tempo per chiudere l'auto e allontanarsi. Durante l'attesa il video si registra comunque, ma non parte nessun avviso. Il messaggio di avvio sul telefono dice dopo quanto partono gli avvisi.
 - **Avvisi sul telefono:** **Telegram** (con il tuo bot) e **[ntfy](https://ntfy.sh)** (app gratuita e open source, senza bot), ognuno con il suo interruttore. Si collegano con un **codice QR** sullo schermo dell'auto: il file `telegram.txt` non serve più. Dal telefono si chiedono foto, video e stato. Con **«Solo con Wi-Fi»** non si usa la rete dell'auto (4G); un contatore mostra i dati usati.
 - **Modalità parcheggio** Time-lapse + eventi: senza nessuno intorno si registra 1 fotogramma al secondo (molto meno spazio); quando l'IA vede una persona o un veicolo si torna ai fotogrammi pieni per 30 s. Spenta di serie.
 - **Chiavetta da usare:** con più chiavette inserite si sceglie dove salvare foto, video e sorveglianza (*Impostazioni › Generali › Registrazioni*).

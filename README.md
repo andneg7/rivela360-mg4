@@ -53,7 +53,7 @@
 - **Animated explanations** in the settings ("i" button) and **over-the-air updates** from this page.
 - **Works with MG4-360-Camera-App** by jamakr4: when Rivela opens the cameras it asks the other app to release them and hands them back when it closes.
 - **Video surveillance with [MG4 Control](https://github.com/SliDeeN/MG4Control)**: while MG4 Control's surveillance is on, Rivela records the 4 cameras to the USB stick, also in **parking mode** (Time-lapse + events).
-- **Sentinel** (test): during surveillance, if a person or a vehicle comes close to the car, a photo of the 4 cameras arrives on your phone. Recognition with artificial intelligence inside the car, no internet needed.
+- **Sentinel** (test): during surveillance, if a person or a vehicle comes close to the car, or someone knocks into it, a photo of the 4 cameras arrives on your phone. Recognition with artificial intelligence inside the car, no internet needed.
 - **Phone alerts** with **Telegram** or **ntfy**, connected with a QR code on the car screen.
 - Languages: English, Italian, German, French, Spanish and Czech.
 
@@ -138,8 +138,10 @@ Parked-car surveillance is started from **[MG4 Control](https://github.com/SliDe
 
 From 2.70 beta 6 you choose the **video quality** (Low, Medium, High) and the **frames per second** (10, 15, 25), with the space they take; Rivela shows the free space on the USB stick and the hours of recording left, and when the stick is full it stops (standard) or **deletes the oldest videos**, like a dashcam. On test: **photos of the 4 cameras on your Telegram** and **live view on your home Wi-Fi** (instructions in the [guide](GUIDE.en.md#telegram-photos-and-live-view-video-surveillance)).
 
-New in 2.7.1 beta 1, in *Settings › Video surveillance*:
+New in 2.7.1 beta 1 and beta 3, in *Settings › Video surveillance*:
 - **Sentinel (test):** while MG4 Control guards the car, Rivela watches the area around it. If an artificial intelligence model, running inside the head unit without internet, recognises a person (or a vehicle, if chosen), a photo of the 4 cameras with an orange box, the side and the time arrives on your phone. You choose the distance (1, 2 or 3 m), the sensitivity and whether to also send a 10 s clip. Off by default. The **«Sentinel test»** button (only in P) turns it on for 2 minutes, to check that the alert arrives.
+- **Impact detection (test, 2.7.1 beta 3):** during surveillance the head unit's accelerometer is read 50 times per second. A knock on the car above the threshold sends an alert with a photo of the 4 cameras to your phone and records full-frame video for 30 s. Three levels (Low, Medium, High), off by default. It works only while surveillance keeps the head unit on.
+- **Wait before alerts (2.7.1 beta 3):** 30 s, 1 min (default), 2 or 5 min after surveillance starts, for the Sentinel and for knocks: time to lock the car and walk away. During the wait the video is recorded anyway, but no alert is sent. The start message on the phone says after how long the alerts begin.
 - **Phone alerts:** **Telegram** (with your own bot) and **[ntfy](https://ntfy.sh)** (free, open-source app, no bot), each with its own switch. They connect with a **QR code** on the car screen: the `telegram.txt` file is no longer needed. From the phone you can ask for a photo, a video and the status. With **«Wi-Fi only»** the car's network (4G) is not used; a counter shows the data used.
 - **Parking mode** Time-lapse + events: with nobody around, 1 frame per second is recorded (much less space); when the AI sees a person or a vehicle, full frame rate comes back for 30 s. Off by default.
 - **Stick to use:** with several USB sticks plugged in, you choose where photos, videos and surveillance are saved (*Settings › General › Recordings*).
