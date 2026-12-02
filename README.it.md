@@ -39,11 +39,11 @@
 
 ## Cosa fa
 - **Vista 360° dall'alto** costruita dalle 4 telecamere, con l'auto disegnata al centro negli 8 colori MG4 (tetto nero o in tinta).
-- **Vista 3D** con il modello dell'auto: si gira con un dito, ha luci, frecce e ruote che sterzano. Tre cerchi a scelta: X-Power, Luxury/Trophy 18″ e Luxury MY22 17″.
+- **Vista 3D** con il modello dell'auto: si gira con un dito, ha luci, frecce e ruote che sterzano e girano (anche a passo lentissimo). Tre cerchi a scelta: X-Power, Luxury/Trophy 18″ e Luxury MY22 17″.
 - **Linee dinamiche** che seguono il volante, in due stili (Classico e Moderno), con tacche a 1, 2 e 3 m.
 - **Sensori di parcheggio** con la distanza in cm, **zoom automatico** sull'ostacolo e avviso di **traffico trasversale** in retromarcia.
 - **Tende 3D dei sensori di parcheggio** nella telecamera posteriore e nella vista 3D: tende colorate vicino al paraurti, verdi, gialle o rosse secondo la distanza. Vedi a colpo d'occhio da che parte è l'ostacolo e quanto è vicino.
-- **Auto trasparente** (prova): sotto l'auto si vede l'asfalto che le telecamere hanno ripreso un attimo prima, e l'auto diventa trasparente poco alla volta. Funziona fino a 8 km/h; un cursore sceglie quanto diventa trasparente.
+- **Auto trasparente** (prova): sotto l'auto si vede l'asfalto che le telecamere hanno ripreso un attimo prima, e l'auto diventa trasparente poco alla volta. Funziona fino a 8 km/h; un cursore sceglie quanto diventa trasparente. Dove l'asfalto non è ancora stato visto l'auto resta piena.
 - **Vista ruote**: quattro finestre raddrizzate accanto alle ruote, con una linea rossa sul bordo dell'auto, per avvicinarsi ai marciapiedi senza toccare gomme e cerchi.
 - **Modalità autolavaggio**: due fasce azzurre mostrano dove passeranno le ruote anteriori.
 - **Vista della telecamera Originale o Panoramica**, scelta per ogni telecamera: la Panoramica ha linee dritte e niente angoli neri.
@@ -52,7 +52,9 @@
 - **Foto, video e registrazione automatica delle manovre**, anche su chiavetta USB; i video hanno la scritta Rivela 360 e la velocità dell'auto.
 - **Spiegazioni animate** nelle impostazioni (pulsante «i») e **aggiornamenti via rete** da questa pagina.
 - **Compatibile con MG4-360-Camera-App** di jamakr4: quando Rivela apre le telecamere chiede all'altra app di lasciarle e gliele restituisce alla chiusura.
-- **Videosorveglianza con [MG4 Control](https://github.com/SliDeeN/MG4Control)**: quando la sorveglianza di MG4 Control è attiva, Rivela registra le 4 telecamere sulla chiavetta USB.
+- **Videosorveglianza con [MG4 Control](https://github.com/SliDeeN/MG4Control)**: quando la sorveglianza di MG4 Control è attiva, Rivela registra le 4 telecamere sulla chiavetta USB, anche in **modalità parcheggio** (Time-lapse + eventi).
+- **Sentinella** (prova): durante la sorveglianza, se una persona o un veicolo si avvicina all'auto arriva sul telefono una foto delle 4 telecamere. Riconoscimento con intelligenza artificiale dentro l'auto, senza internet.
+- **Avvisi sul telefono** con **Telegram** o **ntfy**, collegati con un codice QR sullo schermo dell'auto.
 - Lingue: italiano, inglese, tedesco, francese, spagnolo e ceco.
 
 ## Come si usa
@@ -97,6 +99,8 @@ Normalmente sotto l'auto c'è una zona nera: nessuna telecamera la vede. Con l'*
 
 Funziona nella vista 360° e nella vista 3D. Si accende e si spegne con il pulsante sulla vista 360° (il terzo in alto a destra) oppure in Impostazioni › Vista 360° › Auto, dove la «i» la spiega con un'animazione. Va in pausa sopra gli 8 km/h e riprende sotto i 6. Nella stessa pagina un cursore sceglie quanto diventa trasparente l'auto (30–100%, di serie 70%).
 
+Dalla 2.7.1 beta 1 l'auto diventa trasparente **solo dove c'è asfalto ricordato**: dove le telecamere non l'hanno ancora visto resta piena, con il bordo sfumato. A passo lentissimo, quando l'auto manda velocità 0 (sotto circa 0,3 km/h), l'asfalto continua a scorrere seguendo le telecamere.
+
 > [!CAUTION]
 > È un **ricordo, non un'immagine dal vivo**: se qualcosa finisce sotto l'auto dopo (un sasso, un animale), **non si vede**. Non fidarti solo di questa vista.
 
@@ -133,6 +137,15 @@ Con la **freccia**, a bassa velocità, l'app mostra la telecamera di quel lato. 
 La sorveglianza dell'auto parcheggiata si avvia da **[MG4 Control](https://github.com/SliDeeN/MG4Control)**, l'app di **Paul (SliDeeN)**: *Custode dell'auto › Telecamera di sorveglianza*. Mentre è attiva, Rivela registra le **4 telecamere in sottofondo** (lo schermo resta a MG4 Control), in un video diviso in quattro con data, ora, posizione GPS e il marchio Rivela 360, a pezzi da 5 minuti, nella cartella `MG4-360/surveillance` della chiavetta USB (con «Salvataggio solo su chiavetta USB», attivo di serie, senza chiavetta non registra; se lo spegni, senza chiavetta va nella memoria interna). In Rivela: *Impostazioni › Generali › Videosorveglianza* per accenderla o spegnerla, vedere l'ultima registrazione e aprire i video.
 
 Dalla 2.70 beta 6 si sceglie la **qualità del video** (Bassa, Media, Alta) e i **fotogrammi al secondo** (10, 15, 25), con lo spazio che occupano; Rivela mostra lo spazio libero sulla chiavetta e le ore di registrazione che restano, e quando la chiavetta è piena si ferma (di serie) o **cancella i video più vecchi**, come una dashcam. In prova: **foto delle 4 telecamere sul tuo Telegram** e **diretta sul Wi-Fi di casa** (istruzioni nella [guida](GUIDA.md#foto-su-telegram-e-diretta-videosorveglianza)).
+
+Novità della 2.7.1 beta 1, in *Impostazioni › Videosorveglianza*:
+- **Sentinella (prova):** mentre MG4 Control sorveglia l'auto, Rivela guarda la zona intorno all'auto. Se un modello di intelligenza artificiale, che lavora dentro l'autoradio senza internet, riconosce una persona (o un veicolo, se scelto), arriva sul telefono una foto delle 4 telecamere con un riquadro arancione, il lato e l'ora. Si scelgono la distanza (1, 2 o 3 m), la sensibilità e se mandare anche una clip di 10 s. Spenta di serie. Il pulsante **«Prova Sentinella»** (solo in P) la attiva per 2 minuti, per controllare che l'avviso arrivi.
+- **Avvisi sul telefono:** **Telegram** (con il tuo bot) e **[ntfy](https://ntfy.sh)** (app gratuita e open source, senza bot), ognuno con il suo interruttore. Si collegano con un **codice QR** sullo schermo dell'auto: il file `telegram.txt` non serve più. Dal telefono si chiedono foto, video e stato. Con **«Solo con Wi-Fi»** non si usa la rete dell'auto (4G); un contatore mostra i dati usati.
+- **Modalità parcheggio** Time-lapse + eventi: senza nessuno intorno si registra 1 fotogramma al secondo (molto meno spazio); quando l'IA vede una persona o un veicolo si torna ai fotogrammi pieni per 30 s. Spenta di serie.
+- **Chiavetta da usare:** con più chiavette inserite si sceglie dove salvare foto, video e sorveglianza (*Impostazioni › Generali › Registrazioni*).
+
+> [!NOTE]
+> La Sentinella è un aiuto, non un antifurto: può non vedere qualcuno (buio, pioggia, angoli ciechi) e può dare qualche avviso inutile.
 
 ### Impostazioni
 Si aprono dall'**ingranaggio** in basso a sinistra e sono divise in otto schede. Le cose più utili:
@@ -191,6 +204,7 @@ Testo completo delle condizioni: [**LICENSE**](LICENSE).
 - **Modello 3D dell'auto**: «[2025 MG MG4 (GLB)(mgmotor.com.mx)](https://sketchfab.com/3d-models/2025-mg-mg4-glbmgmotorcommx-ee2e3b0e1a7b481cb2c08e6fc6d2ed9e)» di **MattDoesBlender** (Sketchfab), licenza [**CC BY-NC-SA 4.0**](https://creativecommons.org/licenses/by-nc-sa/4.0/). I file `car3d-pub-*.bin` sono versioni **modificate**: semplificate (da circa 1,1 milioni a circa 430.000–550.000 triangoli), divise in gruppi e riordinate per la scheda grafica, con la carrozzeria ricolorata, gli interni tolti e i loghi del costruttore e le targhe rimossi. I cerchi X-Power sono quelli del modello, con le pinze dei freni colorate; per Luxury/Trophy 18″ e Luxury MY22 17″ il cerchio è un'immagine applicata sul disco, con il coprimozzo senza logo e gomme in proporzione. Anche le immagini dell'auto vista dall'alto usate dall'app sono ricavate da questo modello. Sono distribuite con la stessa licenza: solo uso non commerciale, con questa attribuzione.
 - **Vista ruote**: idea da [MG4-360-Camera-App](https://github.com/jamakr4/MG4-360-Camera-App) di **jamakr4**, con il suo permesso. Il codice è nostro. Anche la collaborazione tra le due app sulle telecamere (Release/Resume) è nata con lui.
 - **Videosorveglianza**: avvio e arresto della registrazione da [MG4 Control](https://github.com/SliDeeN/MG4Control) di **Paul (SliDeeN)**, con i comandi che ha descritto per le app fotocamera compatibili. Il codice di Rivela è nostro.
+- **Sentinella**: riconoscimento con [TensorFlow Lite](https://www.tensorflow.org/lite) e i modelli EfficientDet-Lite2 (MediaPipe) e SSD MobileNet v1, addestrati su COCO, tutti con licenza Apache 2.0. Codici QR con [QR Code generator](https://www.nayuki.io/page/qr-code-generator-library) di Nayuki (MIT).
 - **Caratteri**: Exo 2, Chakra Petch e Orbitron, con licenza SIL Open Font License 1.1.
 - L'app non contiene né usa immagini o testi dell'app di serie: auto vista dall'alto, icone e avvisi sono disegnati da noi. Legge dall'auto solo i dati che servono a funzionare (telecamere, marcia, sterzo, sensori, calibrazione).
 - MG, MG4 e SAIC sono marchi dei rispettivi proprietari, citati solo per indicare la compatibilità.

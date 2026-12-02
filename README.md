@@ -39,11 +39,11 @@
 
 ## What it does
 - **360° top view** built from the 4 cameras, with the car drawn in the middle in the 8 MG4 colours (black or body-coloured roof).
-- **3D view** with a model of the car: turn it with one finger; it has lights, indicators and wheels that steer. Three wheel choices: X-Power, Luxury/Trophy 18″ and Luxury MY22 17″.
+- **3D view** with a model of the car: turn it with one finger; it has lights, indicators and wheels that steer and turn (even at a crawl). Three wheel choices: X-Power, Luxury/Trophy 18″ and Luxury MY22 17″.
 - **Dynamic guide lines** that follow the steering wheel, in two styles (Classic and Modern), with marks at 1, 2 and 3 m.
 - **Parking sensors** with the distance in cm, **automatic zoom** on the obstacle and **cross-traffic** warning in reverse.
 - **3D parking sensor curtains** in the rear camera and in the 3D view: coloured curtains next to the bumper, green, yellow or red depending on the distance. You see at a glance which side the obstacle is on and how close it is.
-- **Transparent car** (test): under the car you see the road the cameras saw a moment earlier, and the car becomes see-through little by little. Works up to 8 km/h; a slider chooses how see-through it becomes.
+- **Transparent car** (test): under the car you see the road the cameras saw a moment earlier, and the car becomes see-through little by little. Works up to 8 km/h; a slider chooses how see-through it becomes. Where the road has not been seen yet, the car stays solid.
 - **Wheel view**: four straightened windows next to the wheels, with a red line on the edge of the car, to get close to kerbs without touching tyres and rims.
 - **Car wash mode**: two blue bands show where the front wheels will go.
 - **Original or Panoramic camera view**, chosen per camera: Panoramic has straight lines and no black corners.
@@ -52,7 +52,9 @@
 - **Photos, videos and automatic recording of manoeuvres**, also to a USB stick; videos show the Rivela 360 mark and the car's speed.
 - **Animated explanations** in the settings ("i" button) and **over-the-air updates** from this page.
 - **Works with MG4-360-Camera-App** by jamakr4: when Rivela opens the cameras it asks the other app to release them and hands them back when it closes.
-- **Video surveillance with [MG4 Control](https://github.com/SliDeeN/MG4Control)**: while MG4 Control's surveillance is on, Rivela records the 4 cameras to the USB stick.
+- **Video surveillance with [MG4 Control](https://github.com/SliDeeN/MG4Control)**: while MG4 Control's surveillance is on, Rivela records the 4 cameras to the USB stick, also in **parking mode** (Time-lapse + events).
+- **Sentinel** (test): during surveillance, if a person or a vehicle comes close to the car, a photo of the 4 cameras arrives on your phone. Recognition with artificial intelligence inside the car, no internet needed.
+- **Phone alerts** with **Telegram** or **ntfy**, connected with a QR code on the car screen.
 - Languages: English, Italian, German, French, Spanish and Czech.
 
 ## How to use it
@@ -97,6 +99,8 @@ Normally the area under the car is black: no camera can see it. With the **trans
 
 It works in the 360° view and in the 3D view. Turn it on or off with the button on the 360° view (third at top right) or in Settings › 360° view › Car, where the "i" explains it with an animation. It pauses above 8 km/h and comes back below 6. On the same page a slider chooses how see-through the car becomes (30–100%, default 70%).
 
+From 2.7.1 beta 1 the car becomes see-through **only where the road is remembered**: where the cameras have not seen it yet, the car stays solid, with a soft edge. At a crawl, when the car reports speed 0 (below about 0.3 km/h), the road keeps moving following the cameras.
+
 > [!CAUTION]
 > It is a **memory, not a live image**: anything that gets under the car later (a stone, an animal) is **not shown**. Never rely on this view alone.
 
@@ -133,6 +137,15 @@ With the **indicator** on, at low speed, the app shows the camera on that side. 
 Parked-car surveillance is started from **[MG4 Control](https://github.com/SliDeeN/MG4Control)**, the app by **Paul (SliDeeN)**: *Car guardian › Surveillance camera*. While it is on, Rivela records the **4 cameras in the background** (the screen stays with MG4 Control), in one video split into four with date, time, GPS position and the Rivela 360 mark, in 5-minute files, in the `MG4-360/surveillance` folder of the USB stick (with «Save to USB stick only», on by default, it does not record without a stick; if you turn it off, without a stick it goes to the internal memory). In Rivela: *Settings › General › Video surveillance* to turn it on or off, see the last recording and open the videos.
 
 From 2.70 beta 6 you choose the **video quality** (Low, Medium, High) and the **frames per second** (10, 15, 25), with the space they take; Rivela shows the free space on the USB stick and the hours of recording left, and when the stick is full it stops (standard) or **deletes the oldest videos**, like a dashcam. On test: **photos of the 4 cameras on your Telegram** and **live view on your home Wi-Fi** (instructions in the [guide](GUIDE.en.md#telegram-photos-and-live-view-video-surveillance)).
+
+New in 2.7.1 beta 1, in *Settings › Video surveillance*:
+- **Sentinel (test):** while MG4 Control guards the car, Rivela watches the area around it. If an artificial intelligence model, running inside the head unit without internet, recognises a person (or a vehicle, if chosen), a photo of the 4 cameras with an orange box, the side and the time arrives on your phone. You choose the distance (1, 2 or 3 m), the sensitivity and whether to also send a 10 s clip. Off by default. The **«Sentinel test»** button (only in P) turns it on for 2 minutes, to check that the alert arrives.
+- **Phone alerts:** **Telegram** (with your own bot) and **[ntfy](https://ntfy.sh)** (free, open-source app, no bot), each with its own switch. They connect with a **QR code** on the car screen: the `telegram.txt` file is no longer needed. From the phone you can ask for a photo, a video and the status. With **«Wi-Fi only»** the car's network (4G) is not used; a counter shows the data used.
+- **Parking mode** Time-lapse + events: with nobody around, 1 frame per second is recorded (much less space); when the AI sees a person or a vehicle, full frame rate comes back for 30 s. Off by default.
+- **Stick to use:** with several USB sticks plugged in, you choose where photos, videos and surveillance are saved (*Settings › General › Recordings*).
+
+> [!NOTE]
+> The Sentinel is an aid, not an alarm: it can miss someone (darkness, rain, blind spots) and can give some useless alerts.
 
 ### Settings
 They open from the **gear** at the bottom left and are split into eight tabs. The most useful things:
@@ -191,6 +204,7 @@ Full text of the terms: [**LICENSE**](LICENSE).
 - **3D car model**: "[2025 MG MG4 (GLB)(mgmotor.com.mx)](https://sketchfab.com/3d-models/2025-mg-mg4-glbmgmotorcommx-ee2e3b0e1a7b481cb2c08e6fc6d2ed9e)" by **MattDoesBlender** (Sketchfab), licensed [**CC BY-NC-SA 4.0**](https://creativecommons.org/licenses/by-nc-sa/4.0/). The `car3d-pub-*.bin` files are **modified** versions: simplified (from about 1.1 million to about 430,000–550,000 triangles), split into groups and reordered for the graphics chip, with the bodywork recoloured, the interior removed, and manufacturer logos and number plates removed. The X-Power wheels are the model's own, with coloured brake calipers; for Luxury/Trophy 18″ and Luxury MY22 17″ the rim is an image applied to the wheel disc, with a logo-free centre cap and tyres in proportion. The top-view car images used by the app are also rendered from this model. They are distributed under the same license: non-commercial use only, with this attribution.
 - **Wheel view**: idea from [MG4-360-Camera-App](https://github.com/jamakr4/MG4-360-Camera-App) by **jamakr4**, with his permission. The code is our own. The camera hand-over between the two apps (Release/Resume) was also developed with him.
 - **Video surveillance**: recording is started and stopped by [MG4 Control](https://github.com/SliDeeN/MG4Control) by **Paul (SliDeeN)**, using the commands described for compatible camera apps. Rivela's code is our own.
+- **Sentinel**: object recognition with [TensorFlow Lite](https://www.tensorflow.org/lite) and the EfficientDet-Lite2 model (MediaPipe) and SSD MobileNet v1, trained on COCO, all under the Apache 2.0 license. QR codes with [QR Code generator](https://www.nayuki.io/page/qr-code-generator-library) by Nayuki (MIT).
 - **Fonts**: Exo 2, Chakra Petch and Orbitron, under the SIL Open Font License 1.1.
 - The app neither contains nor uses images or text from the stock app: the top-view car, icons and warnings are our own. It only reads from the car the data it needs to work (cameras, gear, steering, sensors, calibration).
 - MG, MG4 and SAIC are trademarks of their respective owners, mentioned only to indicate compatibility.
