@@ -10,12 +10,12 @@
       "notes": "Versione consigliata di Rivela 360 (beta 9, provata sulle auto dei tester): vista 360\u00b0, vista 3D, auto vista dall'alto negli 8 colori con tetto nero o in tinta, linee d'ingombro, sensori, traffico trasversale, autolavaggio, registrazione. Resta una versione sperimentale: leggi le avvertenze e usala con cautela."
     },
     "beta": {
-      "versionCode": 27044,
-      "versionName": "2.7.1 beta 3",
-      "file": "releases/Rivela360-v2.7.1-beta3.apk",
-      "sha256": "63145a65bcd5393ad0c88cd95712a493cf0aabf6a704dbaa75a2dc30f100de08",
-      "size": 13426422,
-      "notes": "2.7.1 beta 3: rilevamento urti (prova) con l'accelerometro dell'autoradio durante la sorveglianza, avviso con foto delle 4 telecamere e video a fotogrammi pieni per 30 s (spento di serie); attesa prima degli avvisi della Sentinella e degli urti a scelta (30 s, 1 min di serie, 2 o 5 min), indicata nel messaggio di avvio; testi non pi\u00f9 tagliati nel menu laterale e nei riquadri Telegram/ntfy. Contiene la 2.7.1 beta 1. Versione sperimentale: usare con cautela."
+      "versionCode": 27051,
+      "versionName": "2.7.1 beta 4",
+      "file": "releases/Rivela360-v2.7.1-beta4.apk",
+      "sha256": "ab9040fbdc42779cad397ecb04173de6f811527d332acacf62ea319d1b808c00",
+      "size": 13446902,
+      "notes": "2.7.1 beta 4: prima R dopo l'accensione, le telecamere vengono richieste appena Rivela \u00e8 sullo schermo anche con il segnale della 360 di serie acceso; time-lapse della sorveglianza a fotogrammi pieni solo per avvisi confermati, urti o conferme in attesa; Sentinella: davanti e dietro, ci\u00f2 che \u00e8 alto nell'immagine \u00e8 considerato lontano (meno falsi avvisi). Contiene tutte le novit\u00e0 delle prove interne precedenti (Sentinella pi\u00f9 precisa senza avvisi per auto ferme, invio remoto con interruttore generale, chiavetta riconosciuta anche con i volumi di Android, eventi inviati a MG4 Control, rilevamento urti) e della 2.7.1 beta 3."
     }
   }
 }
