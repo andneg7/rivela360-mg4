@@ -1,0 +1,12 @@
+{
+  "channels": {
+    "test": {
+      "versionCode": 27052,
+      "versionName": "2.7.1 beta 5",
+      "file": "releases/Rivela360-v2.7.1-beta5.apk",
+      "sha256": "e8a58900828487b9fa1738e13cf4413e16104bed32479b129c06562787800d79",
+      "size": 13450998,
+      "notes": "TEST: 2.7.1 beta 5 di prova (27052): Sentinella, conferma solo con osservazioni senza buchi oltre 3 s, persona ferma che riprende a muoversi ricontrollata, rapporto con avvistamenti interrotti per camera; contiene la 2.7.1 beta 4"
+    }
+  }
+}
