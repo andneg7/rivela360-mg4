@@ -25,7 +25,7 @@ for name, ch in d.get("channels", {}).items():
     if hashlib.sha256(data).hexdigest() != ch.get("sha256"):
         fail(f"[{name}] sha256 diverso dal file {f}")
     m = re.fullmatch(r"(\d+)\.(\d+)(?: beta (\d+))?", ch.get("versionName", ""))
-    m3 = re.fullmatch(r"(\d+)\.(\d+)\.(\d+) beta (\d+)", ch.get("versionName", ""))   # (2.7.1 beta 1) nome a tre numeri
+    m3 = re.fullmatch(r"(\d+)\.(\d+)\.(\d+)(?: beta (\d+))?", ch.get("versionName", ""))   # (2.7.1 beta 1) nome a tre numeri
     if m3:
         base = int(m3.group(1)) * 10000 + int(m3.group(2)) * 1000
         got = ch.get("versionCode")
