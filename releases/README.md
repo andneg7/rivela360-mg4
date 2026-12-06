@@ -9,7 +9,7 @@
 
 | Canale | Versione | Stato |
 |---|---|---|
-| stabile | 2.11 beta 9 | ✅ consigliata (provata dai tester) |
+| stabile | 2.7.2 | ✅ consigliata (provata dai tester) |
 | beta | 2.7.1 beta 4 | 🔬 versione di prova |
 
 Installazione manuale: scarica l'APK (pulsante *Download raw file*), copialo su una chiavetta USB e installalo dal gestore file dell'auto. Vedi la [guida](../GUIDA.md).
