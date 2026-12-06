@@ -15,6 +15,8 @@
 <a href="https://github.com/andneg7/rivela360-mg4/releases"><img alt="Download" src="https://img.shields.io/github/downloads/andneg7/rivela360-mg4/total?logo=github&label=download"></a>
 </p>
 
+<p align="center"><a href="https://t.me/+nQKWF_vDu9A3ZDZk"><img alt="Join the Rivela 360 Telegram group" src="https://img.shields.io/badge/💬%20Join%20the%20group-Telegram-26a5e4?logo=telegram&logoColor=white&style=for-the-badge"></a></p>
+
 <p align="center"><a href="https://ko-fi.com/rivela360"><img alt="Buy me a coffee on Ko-fi" src="https://img.shields.io/badge/☕%20Buy%20me%20a%20coffee-Ko--fi-ff5e5b?logo=kofi&logoColor=white&style=for-the-badge"></a> <a href="https://www.paypal.me/anegri18"><img alt="Donate with PayPal" src="https://img.shields.io/badge/Donate-PayPal-0070ba?logo=paypal&logoColor=white&style=for-the-badge"></a><br><sub>Rivela 360 is free and made by one person in his spare time. If it saved you a scratch, buy me a coffee ☕</sub></p>
 
 **An alternative 360° view for the MG4 Electric.** An independent, free project that replaces the stock 360° view with a clearer one, a 3D model of the car and many extra features.
@@ -185,6 +187,9 @@ How the cameras, firmware, stock 360° app, fast rear-view camera and car data w
 
 ## Beta testing
 Want to help test it? The instructions, with the list of tests and the form for your result, are in [**BETATEST.en.md**](BETATEST.en.md).
+
+## Community
+Questions, tips and news from other owners: join the **[Rivela 360 MG4 - Official Group](https://t.me/+nQKWF_vDu9A3ZDZk)** on Telegram.
 
 ## Reporting a problem
 Settings › *Tests and advanced* › Diagnostics › *Save and send diagnostic logs*: the file is saved to `Download/MG4-360-log`. Open a [GitHub Issue](https://github.com/andneg7/rivela360-mg4/issues/new) and attach the file, stating the car model and year, firmware, app version and what you were doing. Issues are public: no personal data.
