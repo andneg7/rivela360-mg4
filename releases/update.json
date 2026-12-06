@@ -10,12 +10,12 @@
       "notes": "2.7.2 stabile: prima versione stabile dopo la serie 2.7.1 beta. Raccoglie tutte le novit\u00e0 dalla beta 1 alla beta 5: Sentinella con riconoscimento delle persone e dei veicoli, avvisi sul telefono con Telegram e ntfy (foto delle 4 telecamere), rilevamento urti, attesa prima degli avvisi, prima R dopo l'accensione con le telecamere richieste subito, chiavetta riconosciuta anche quando Android non la elenca, invio remoto con interruttore generale, auto trasparente pi\u00f9 fedele a passo lentissimo. Resta una versione sperimentale: leggi le avvertenze."
     },
     "beta": {
-      "versionCode": 27051,
-      "versionName": "2.7.1 beta 4",
-      "file": "releases/Rivela360-v2.7.1-beta4.apk",
-      "sha256": "ab9040fbdc42779cad397ecb04173de6f811527d332acacf62ea319d1b808c00",
-      "size": 13446902,
-      "notes": "2.7.1 beta 4: prima R dopo l'accensione, le telecamere vengono richieste appena Rivela \u00e8 sullo schermo anche con il segnale della 360 di serie acceso; time-lapse della sorveglianza a fotogrammi pieni solo per avvisi confermati, urti o conferme in attesa; Sentinella: davanti e dietro, ci\u00f2 che \u00e8 alto nell'immagine \u00e8 considerato lontano (meno falsi avvisi). Contiene tutte le novit\u00e0 delle prove interne precedenti (Sentinella pi\u00f9 precisa senza avvisi per auto ferme, invio remoto con interruttore generale, chiavetta riconosciuta anche con i volumi di Android, eventi inviati a MG4 Control, rilevamento urti) e della 2.7.1 beta 3."
+      "versionCode": 27060,
+      "versionName": "2.7.2",
+      "file": "releases/Rivela360-v2.7.2.apk",
+      "sha256": "b0de6a1946b004dc20c24a46ec49ec3266260263429a96c52cc9e8c5e8304c33",
+      "size": 13455094,
+      "notes": "2.7.2 stabile: prima versione stabile dopo la serie 2.7.1 beta. Raccoglie tutte le novit\u00e0 dalla beta 1 alla beta 5: Sentinella con riconoscimento delle persone e dei veicoli, avvisi sul telefono con Telegram e ntfy (foto delle 4 telecamere), rilevamento urti, attesa prima degli avvisi, prima R dopo l'accensione con le telecamere richieste subito, chiavetta riconosciuta anche quando Android non la elenca, invio remoto con interruttore generale, auto trasparente pi\u00f9 fedele a passo lentissimo. Resta una versione sperimentale: leggi le avvertenze."
     }
   }
 }
