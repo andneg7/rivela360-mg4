@@ -2,20 +2,20 @@
   "format": 1,
   "channels": {
     "stabile": {
-      "versionCode": 27060,
+      "versionCode": 27061,
       "versionName": "2.7.2",
       "file": "releases/Rivela360-v2.7.2.apk",
-      "sha256": "b0de6a1946b004dc20c24a46ec49ec3266260263429a96c52cc9e8c5e8304c33",
-      "size": 13455094,
-      "notes": "2.7.2 stabile: prima versione stabile dopo la serie 2.7.1 beta. Raccoglie tutte le novit\u00e0 dalla beta 1 alla beta 5: Sentinella con riconoscimento delle persone e dei veicoli, avvisi sul telefono con Telegram e ntfy (foto delle 4 telecamere), rilevamento urti, attesa prima degli avvisi, prima R dopo l'accensione con le telecamere richieste subito, chiavetta riconosciuta anche quando Android non la elenca, invio remoto con interruttore generale, auto trasparente pi\u00f9 fedele a passo lentissimo. Resta una versione sperimentale: leggi le avvertenze."
+      "sha256": "49345018021999289c556d64edbc6b13162ba9db7748cdb558707ad1a8669693",
+      "size": 13459190,
+      "notes": "2.7.2 stabile: prima versione stabile dopo la serie 2.7.1 beta. Raccoglie tutte le novit\u00e0 dalla beta 1 alla beta 5: Sentinella con riconoscimento delle persone e dei veicoli, avvisi sul telefono con Telegram e ntfy (foto delle 4 telecamere), rilevamento urti, attesa prima degli avvisi, prima R dopo l'accensione con le telecamere richieste subito, chiavetta riconosciuta anche quando Android non la elenca, invio remoto con interruttore generale, auto trasparente pi\u00f9 fedele a passo lentissimo. Nuovo: il registro eventi si salva anche sulla chiavetta (MG4-360\\log, un file per giorno, 14 giorni), mai inviato da solo. Resta una versione sperimentale: leggi le avvertenze."
     },
     "beta": {
-      "versionCode": 27060,
+      "versionCode": 27061,
       "versionName": "2.7.2",
       "file": "releases/Rivela360-v2.7.2.apk",
-      "sha256": "b0de6a1946b004dc20c24a46ec49ec3266260263429a96c52cc9e8c5e8304c33",
-      "size": 13455094,
-      "notes": "2.7.2 stabile: prima versione stabile dopo la serie 2.7.1 beta. Raccoglie tutte le novit\u00e0 dalla beta 1 alla beta 5: Sentinella con riconoscimento delle persone e dei veicoli, avvisi sul telefono con Telegram e ntfy (foto delle 4 telecamere), rilevamento urti, attesa prima degli avvisi, prima R dopo l'accensione con le telecamere richieste subito, chiavetta riconosciuta anche quando Android non la elenca, invio remoto con interruttore generale, auto trasparente pi\u00f9 fedele a passo lentissimo. Resta una versione sperimentale: leggi le avvertenze."
+      "sha256": "49345018021999289c556d64edbc6b13162ba9db7748cdb558707ad1a8669693",
+      "size": 13459190,
+      "notes": "2.7.2 stabile: prima versione stabile dopo la serie 2.7.1 beta. Raccoglie tutte le novit\u00e0 dalla beta 1 alla beta 5: Sentinella con riconoscimento delle persone e dei veicoli, avvisi sul telefono con Telegram e ntfy (foto delle 4 telecamere), rilevamento urti, attesa prima degli avvisi, prima R dopo l'accensione con le telecamere richieste subito, chiavetta riconosciuta anche quando Android non la elenca, invio remoto con interruttore generale, auto trasparente pi\u00f9 fedele a passo lentissimo. Nuovo: il registro eventi si salva anche sulla chiavetta (MG4-360\\log, un file per giorno, 14 giorni), mai inviato da solo. Resta una versione sperimentale: leggi le avvertenze."
     }
   }
 }
