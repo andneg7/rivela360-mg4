@@ -1,0 +1,12 @@
+{
+  "channels": {
+    "test": {
+      "versionCode": 27063,
+      "versionName": "2.7.3 beta 2",
+      "file": "releases/Rivela360-v2.7.3-beta2.apk",
+      "sha256": "bc2ac26c7e978c3937215665455139499ef032bd022f7124ed6ea54d3393bf71",
+      "size": 13479670,
+      "notes": "TEST: 2.7.3 beta 2 di prova (27063): telecamere occupate, riga holders nel registro e rete di sicurezza anticipata se tutte e 4 busy per 1,5 s; contiene la beta 1 (27062)"
+    }
+  }
+}
