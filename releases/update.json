@@ -1,0 +1,12 @@
+{
+  "channels": {
+    "test": {
+      "versionCode": 27064,
+      "versionName": "2.7.3 beta 3",
+      "file": "releases/Rivela360-v2.7.3-beta3.apk",
+      "sha256": "06acad43f06710143692b07eeb00fa17605b1508d96ce582c9bd95bd61aab329",
+      "size": 13483766,
+      "notes": "TEST: 2.7.3 beta 3 (27064): vista Ampia per la telecamera anteriore, finestra centrale nei passaggi stretti con icona nella vista dall'alto, auto trasparente senza bordo nero, scaricamento del modello 3D con ripresa e 6 tentativi; contiene la beta 2 (27063)"
+    }
+  }
+}
