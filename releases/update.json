@@ -10,12 +10,12 @@
       "notes": "2.7.2 stabile: prima versione stabile dopo la serie 2.7.1 beta. Raccoglie tutte le novit\u00e0 dalla beta 1 alla beta 5: Sentinella con riconoscimento delle persone e dei veicoli, avvisi sul telefono con Telegram e ntfy (foto delle 4 telecamere), rilevamento urti, attesa prima degli avvisi, prima R dopo l'accensione con le telecamere richieste subito, chiavetta riconosciuta anche quando Android non la elenca, invio remoto con interruttore generale, auto trasparente pi\u00f9 fedele a passo lentissimo. Nuovo: il registro eventi si salva anche sulla chiavetta (MG4-360\\log, un file per giorno, 14 giorni), mai inviato da solo. Resta una versione sperimentale: leggi le avvertenze."
     },
     "beta": {
-      "versionCode": 27061,
-      "versionName": "2.7.2",
-      "file": "releases/Rivela360-v2.7.2.apk",
-      "sha256": "49345018021999289c556d64edbc6b13162ba9db7748cdb558707ad1a8669693",
-      "size": 13459190,
-      "notes": "2.7.2 stabile: prima versione stabile dopo la serie 2.7.1 beta. Raccoglie tutte le novit\u00e0 dalla beta 1 alla beta 5: Sentinella con riconoscimento delle persone e dei veicoli, avvisi sul telefono con Telegram e ntfy (foto delle 4 telecamere), rilevamento urti, attesa prima degli avvisi, prima R dopo l'accensione con le telecamere richieste subito, chiavetta riconosciuta anche quando Android non la elenca, invio remoto con interruttore generale, auto trasparente pi\u00f9 fedele a passo lentissimo. Nuovo: il registro eventi si salva anche sulla chiavetta (MG4-360\\log, un file per giorno, 14 giorni), mai inviato da solo. Resta una versione sperimentale: leggi le avvertenze."
+      "versionCode": 27064,
+      "versionName": "2.7.3 beta 3",
+      "file": "releases/Rivela360-v2.7.3-beta3.apk",
+      "sha256": "a89a0d75a354972fdf79e084bc5d884b9b88dea1bc29e67ebf883d12a16e6338",
+      "size": 13483766,
+      "notes": "2.7.3 beta 3: vista \u00abAmpia\u00bb per la telecamera anteriore (non di serie); passaggi stretti con finestra centrale (telecamera anteriore tra le due laterali, icona nella vista dall'alto); auto trasparente senza bordo scuro; scaricamento del modello 3D che riprende dopo un calo di rete e riprova fino a 6 volte. Contiene la beta 2 (telecamere occupate: se tutte e 4 restano occupate per 1,5 s dopo la R si apre subito la 360 di serie) e la beta 1 (vista per passaggi stretti, spenta di serie; ruote nascoste nella vista dall'alto). Contiene tutte le novit\u00e0 della 2.7.2."
     }
   }
 }
