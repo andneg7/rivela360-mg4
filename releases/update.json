@@ -1,0 +1,12 @@
+{
+  "channels": {
+    "test": {
+      "versionCode": 27068,
+      "versionName": "2.7.3 beta 7",
+      "file": "releases/Rivela360-v2.7.3-beta7.apk",
+      "sha256": "cde8035ce85896d609cce26dfc8ac55f0b37c592ac2d7d90ed01d4cc3594e8f9",
+      "size": 13532918,
+      "notes": "TEST: 2.7.3 beta 7 (27068): Ripercorri e Novit\u00e0 tradotti anche in tedesco, spagnolo, francese e ceco"
+    }
+  }
+}
