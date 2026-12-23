@@ -49,9 +49,15 @@
 - **Vista ruote**: quattro finestre raddrizzate accanto alle ruote, con una linea rossa sul bordo dell'auto, per avvicinarsi ai marciapiedi senza toccare gomme e cerchi.
 - **Modalità autolavaggio**: due fasce azzurre mostrano dove passeranno le ruote anteriori.
 - **Vista della telecamera Originale o Panoramica**, scelta per ogni telecamera: la Panoramica ha linee dritte e niente angoli neri.
+- **Novità in prova (canale Beta, 2.7.3)**, tutte spente di serie:
+  - **Ripercorri**: in retromarcia mostra come rifare all'indietro la strada appena percorsa, con un volante animato.
+  - **Angolo cieco sul quadro**: con la freccia, la telecamera laterale compare sul quadro strumenti.
+  - **Distanze nei riquadri dei sensori**, in centimetri.
+  - **Passaggi stretti**: le due telecamere laterali che guardano avanti, con due linee larghe quanto l'auto.
 - **Apertura automatica** in retromarcia e con le frecce, con velocità di apertura e chiusura regolabili.
 - **Rete di sicurezza**: se in retromarcia l'immagine non arriva entro 2,5 secondi, si apre la 360 di serie.
 - **Foto, video e registrazione automatica delle manovre**, anche su chiavetta USB; i video hanno la scritta Rivela 360 e la velocità dell'auto.
+- **Registro sulla chiavetta**: il registro eventi si salva sulla chiavetta USB (ultimi 14 giorni) e non viene mai inviato da solo.
 - **Spiegazioni animate** nelle impostazioni (pulsante «i») e **aggiornamenti via rete** da questa pagina.
 - **Compatibile con MG4-360-Camera-App** di jamakr4: quando Rivela apre le telecamere chiede all'altra app di lasciarle e gliele restituisce alla chiusura.
 - **Videosorveglianza con [MG4 Control](https://github.com/SliDeeN/MG4Control)**: quando la sorveglianza di MG4 Control è attiva, Rivela registra le 4 telecamere sulla chiavetta USB, anche in **modalità parcheggio** (Time-lapse + eventi).
@@ -76,6 +82,15 @@ Vicino al paraurti compaiono le **barre dei sensori**, con la distanza dell'osta
 #### Tende 3D dei sensori di parcheggio
 > [!TIP]
 > Nella **telecamera posteriore** e nella **vista 3D** i sensori di parcheggio sono **tende 3D colorate** vicino al paraurti: **verdi** quando l'ostacolo è lontano, poi **gialle**, poi **rosse** quando è vicino. Senza bisogno di leggere i numeri, il colore e la posizione della tenda ti dicono subito **da che parte** è l'ostacolo e **quanto** manca.
+
+#### Ripercorri (prova, 2.7.3 beta)
+Utile quando devi uscire in retromarcia da dove sei entrato: un vicolo, un parcheggio, un cortile. L'app ricorda gli ultimi **50 m fatti in avanti** (sotto i 35 km/h), anche da chiusa. In retromarcia, sulla telecamera posteriore compare il pulsante **«↶ Ripercorri»**: la strada percorsa si vede in azzurro e un volante disegnato mostra di quanto girare. Si accende in *Impostazioni › Retromarcia*.
+
+> [!CAUTION]
+> La posizione è **stimata**: l'errore cresce con la distanza e gli ostacoli nuovi non vengono rilevati. L'app non muove il volante. Guarda sempre intorno all'auto.
+
+#### Distanze nei riquadri dei sensori (prova, 2.7.3 beta)
+In *Impostazioni › Retromarcia* si può scrivere la distanza in cm dentro ogni riquadro dei sensori. L'auto dà i centimetri precisi solo dell'ostacolo più vicino: negli altri riquadri il numero è indicativo e ha davanti il segno **~**.
 
 ### Cambiare vista
 - **Telecamera:** tocca la zona intorno all'auto che vuoi vedere: davanti, dietro o uno dei lati.
@@ -135,6 +150,15 @@ Con la **freccia**, a bassa velocità, l'app mostra la telecamera di quel lato. 
 
 ![Telecamera anteriore in marcia avanti](immagini/guida-marcia-avanti.jpg)
 
+#### Angolo cieco sul quadro (prova, 2.7.3 beta)
+Con Rivela chiusa, quando metti la **freccia** il quadro strumenti mostra la telecamera laterale di quel lato, puntata sulla corsia accanto e specchiata come uno specchietto. Si accende in *Impostazioni › Marcia Avanti (D)*, dove si scelgono la velocità minima, la pagina del quadro (Navigazione, Media o entrambe) e la calibrazione (solo da fermi, in P). Mentre il riquadro è visibile, le dashcam che usano le stesse telecamere sono in pausa.
+
+> [!CAUTION]
+> È solo un aiuto: **non rileva i veicoli** e non sostituisce gli specchietti né il controllo diretto.
+
+#### Passaggi stretti (prova, 2.7.3 beta)
+Per sbarre dei parcheggi, cancelli e garage stretti. In D, sotto i 10 km/h, un pulsante sulla telecamera mostra le **due telecamere laterali che guardano avanti**, con la telecamera anteriore in una finestra al centro. Due linee gialle indicano quanto è larga l'auto con gli specchietti (più un margine a scelta), lungo la strada del volante. Si accende in *Impostazioni › Marcia Avanti (D)* e non si apre mai da sola.
+
 ### Videosorveglianza (MG4 Control)
 La sorveglianza dell'auto parcheggiata si avvia da **[MG4 Control](https://github.com/SliDeeN/MG4Control)**, l'app di **Paul (SliDeeN)**: *Custode dell'auto › Telecamera di sorveglianza*. Mentre è attiva, Rivela registra le **4 telecamere in sottofondo** (lo schermo resta a MG4 Control), in un video diviso in quattro con data, ora, posizione GPS e il marchio Rivela 360, a pezzi da 5 minuti, nella cartella `MG4-360/surveillance` della chiavetta USB (con «Salvataggio solo su chiavetta USB», attivo di serie, senza chiavetta non registra; se lo spegni, senza chiavetta va nella memoria interna). In Rivela: *Impostazioni › Generali › Videosorveglianza* per accenderla o spegnerla, vedere l'ultima registrazione e aprire i video.
 
@@ -159,12 +183,12 @@ Impostazioni della Sentinella (*Impostazioni › Videosorveglianza*):
 > La Sentinella è un aiuto, non un antifurto: può non vedere qualcuno (buio, pioggia, angoli ciechi) e può dare qualche avviso inutile.
 
 ### Impostazioni
-Si aprono dall'**ingranaggio** in basso a sinistra e sono divise in otto schede. Le cose più utili:
+Si aprono dall'**ingranaggio** in basso a sinistra e sono divise in nove schede. Le cose più utili:
 
 - **Apertura e chiusura:** cosa si apre con la retromarcia e le frecce, **Rivela 360 o la 360 di serie**. Da qui si torna alla 360 di serie in qualsiasi momento. Se apri l'app a mano, può restare aperta finché la chiudi tu.
-- **Retromarcia** e **Marcia avanti:** linee guida, stile delle linee (Classico o Moderno) e zoom automatico sull'ostacolo, con la distanza a cui parte.
-- **Vista 360°** e **Vista 3D:** colore dell'auto e del tetto, cerchi, luci e luminosità del modello 3D.
-- **Prove e avanzate:** prove da fermi (retromarcia, sensori, traffico trasversale simulati) e la vista di ogni telecamera, **Originale** o **Panoramica**.
+- **Retromarcia** e **Marcia avanti:** linee guida, stile delle linee (Classico o Moderno) e zoom automatico sull'ostacolo, con la distanza a cui parte. Qui ci sono anche le novità in prova (Ripercorri, distanze nei riquadri, passaggi stretti, angolo cieco).
+- **Vista 360°** e **Vista 3D:** colore dell'auto e del tetto, cerchi, luci e luminosità del modello 3D. Nella vista dall'alto si possono anche nascondere le ruote disegnate sull'auto (2.7.3 beta).
+- **Prove e avanzate:** prove da fermi (retromarcia, sensori, traffico trasversale simulati) e la vista di ogni telecamera, **Originale** o **Panoramica** (dalla 2.7.3 beta 3 anche **Ampia** per quella anteriore).
 - **Aggiornamenti:** l'app si aggiorna via rete da questa pagina GitHub; qui si rileggono anche le novità di ogni versione.
 
 Se hai un dubbio su una voce, tocca la **«i»** accanto: una breve animazione spiega cosa fa.
@@ -173,6 +197,9 @@ Se hai un dubbio su una voce, tocca la **«i»** accanto: una breve animazione s
 ![Impostazioni: retromarcia](immagini/impostazioni-retromarcia.jpg)
 ![Impostazioni: vista 3D](immagini/impostazioni-vista-3d.jpg)
 ![Impostazioni: prove e avanzate](immagini/impostazioni-prove-avanzate.jpg)
+
+> [!NOTE]
+> Le funzioni segnate **«2.7.3 beta»** ci sono solo sul canale **Beta** (*Impostazioni › Aggiornamenti*). Sono nuove: provale prima con calma, in un posto libero.
 
 ## Installare
 La guida passo passo, con il ritorno alla 360 di serie, è in [**GUIDA.md**](GUIDA.md). In breve:

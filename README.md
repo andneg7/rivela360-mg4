@@ -49,9 +49,15 @@
 - **Wheel view**: four straightened windows next to the wheels, with a red line on the edge of the car, to get close to kerbs without touching tyres and rims.
 - **Car wash mode**: two blue bands show where the front wheels will go.
 - **Original or Panoramic camera view**, chosen per camera: Panoramic has straight lines and no black corners.
+- **New, in testing (Beta channel, 2.7.3)**, all off by default:
+  - **Reverse retrace**: in reverse, it shows how to drive back along the path you have just taken, with an animated steering wheel.
+  - **Blind spot on the instrument cluster**: with the turn signal on, the side camera appears on the cluster.
+  - **Distances in the sensor boxes**, in centimetres.
+  - **Narrow passages**: the two side cameras looking ahead, with two lines as wide as the car.
 - **Automatic opening** in reverse and with the indicators, with adjustable opening and closing speeds.
 - **Safety net**: if the image does not arrive within 2.5 seconds in reverse, the stock 360 opens.
 - **Photos, videos and automatic recording of manoeuvres**, also to a USB stick; videos show the Rivela 360 mark and the car's speed.
+- **Log on the USB stick**: the event log is saved on the USB stick (last 14 days) and is never sent automatically.
 - **Animated explanations** in the settings ("i" button) and **over-the-air updates** from this page.
 - **Works with MG4-360-Camera-App** by jamakr4: when Rivela opens the cameras it asks the other app to release them and hands them back when it closes.
 - **Video surveillance with [MG4 Control](https://github.com/SliDeeN/MG4Control)**: while MG4 Control's surveillance is on, Rivela records the 4 cameras to the USB stick, also in **parking mode** (Time-lapse + events).
@@ -76,6 +82,15 @@ Near the bumper the **sensor bars** appear, with the obstacle distance in centim
 #### 3D parking sensor curtains
 > [!TIP]
 > In the **rear camera** and in the **3D view** the parking sensors are **coloured 3D curtains** next to the bumper: **green** when the obstacle is far, then **yellow**, then **red** when it is close. Even without reading the numbers, the colour and position of the curtain tell you straight away **which side** the obstacle is on and **how much room** is left.
+
+#### Reverse retrace (test, 2.7.3 beta)
+Handy when you have to back out the way you came in: an alley, a car park, a courtyard. The app remembers the last **50 m driven forwards** (below 35 km/h), even when it is closed. In reverse, the **“↶ Retrace”** button appears on the rear camera: the path is drawn in light blue and a drawn steering wheel shows how far to turn. Turn it on in *Settings › Reverse*.
+
+> [!CAUTION]
+> The position is **estimated**: the error grows with distance and new obstacles are not detected. The app does not move the steering wheel. Always look around the car.
+
+#### Distances in the sensor boxes (test, 2.7.3 beta)
+In *Settings › Reverse* you can show the distance in cm inside each sensor box. The car gives exact centimetres only for the nearest obstacle: in the other boxes the number is approximate and starts with **~**.
 
 ### Changing view
 - **Camera:** tap the area around the car you want to see: front, rear or one of the sides.
@@ -135,6 +150,15 @@ With the **indicator** on, at low speed, the app shows the camera on that side. 
 
 ![Front camera driving forward](immagini/guida-marcia-avanti.jpg)
 
+#### Blind spot on the instrument cluster (test, 2.7.3 beta)
+With Rivela closed, when you use the **turn signal** the instrument cluster shows the side camera of that side, aimed at the next lane and mirrored like a wing mirror. Turn it on in *Settings › Forward (D)*, where you choose the minimum speed, the cluster page (Navigation, Media or both) and the calibration (only when stationary, in P). While the image is visible, dashcams using the same cameras are paused.
+
+> [!CAUTION]
+> It is only an aid: it **does not detect vehicles** and does not replace the mirrors or looking yourself.
+
+#### Narrow passages (test, 2.7.3 beta)
+For car park barriers, gates and tight garages. In D, below 10 km/h, a button on the camera shows the **two side cameras looking ahead**, with the front camera in a central window. Two yellow lines show how wide the car is with its mirrors (plus a margin you choose), along the steering path. Turn it on in *Settings › Forward (D)*; it never opens by itself.
+
 ### Video surveillance (MG4 Control)
 Parked-car surveillance is started from **[MG4 Control](https://github.com/SliDeeN/MG4Control)**, the app by **Paul (SliDeeN)**: *Car guardian › Surveillance camera*. While it is on, Rivela records the **4 cameras in the background** (the screen stays with MG4 Control), in one video split into four with date, time, GPS position and the Rivela 360 mark, in 5-minute files, in the `MG4-360/surveillance` folder of the USB stick (with «Save to USB stick only», on by default, it does not record without a stick; if you turn it off, without a stick it goes to the internal memory). In Rivela: *Settings › General › Video surveillance* to turn it on or off, see the last recording and open the videos.
 
@@ -159,12 +183,12 @@ Sentinel settings (*Settings › Video surveillance*):
 > The Sentinel is an aid, not an alarm: it can miss someone (darkness, rain, blind spots) and can give some useless alerts.
 
 ### Settings
-They open from the **gear** at the bottom left and are split into eight tabs. The most useful things:
+They open from the **gear** at the bottom left and are split into nine tabs. The most useful things:
 
 - **Opening and closing:** what opens with reverse and the indicators, **Rivela 360 or the stock 360**. From here you can go back to the stock 360 at any time. If you open the app by hand, it can stay open until you close it.
-- **Reverse** and **Drive:** guide lines, line style (Classic or Modern) and automatic zoom on the obstacle, with the distance it starts at.
-- **360° view** and **3D view:** car and roof colour, wheels, lights and brightness of the 3D model.
-- **Tests and advanced:** stationary tests (simulated reverse, sensors, cross traffic) and the view of each camera, **Original** or **Panoramic**.
+- **Reverse** and **Drive:** guide lines, line style (Classic or Modern) and automatic zoom on the obstacle, with the distance it starts at. The new test features are here too (retrace, distances in the boxes, narrow passages, blind spot).
+- **360° view** and **3D view:** car and roof colour, wheels, lights and brightness of the 3D model. In the top view you can also hide the wheels drawn on the car (2.7.3 beta).
+- **Tests and advanced:** stationary tests (simulated reverse, sensors, cross traffic) and the view of each camera, **Original** or **Panoramic** (from 2.7.3 beta 3 also **Wide** for the front camera).
 - **Updates:** the app updates over the air from this GitHub page; here you can also read again what is new in each version.
 
 If you are unsure about an option, tap the **"i"** next to it: a short animation explains what it does.
@@ -173,6 +197,9 @@ If you are unsure about an option, tap the **"i"** next to it: a short animation
 ![Settings: reverse](immagini/impostazioni-retromarcia.jpg)
 ![Settings: 3D view](immagini/impostazioni-vista-3d.jpg)
 ![Settings: tests and advanced](immagini/impostazioni-prove-avanzate.jpg)
+
+> [!NOTE]
+> The features marked **“2.7.3 beta”** are only on the **Beta** channel (*Settings › Updates*). They are new: try them calmly first, in an open space.
 
 ## Installing
 The step-by-step guide, including how to go back to the stock 360, is in [**GUIDE.en.md**](GUIDE.en.md). In short:
