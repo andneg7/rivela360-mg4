@@ -10,12 +10,12 @@
       "notes": "2.7.2 stabile: prima versione stabile dopo la serie 2.7.1 beta. Raccoglie tutte le novit\u00e0 dalla beta 1 alla beta 5: Sentinella con riconoscimento delle persone e dei veicoli, avvisi sul telefono con Telegram e ntfy (foto delle 4 telecamere), rilevamento urti, attesa prima degli avvisi, prima R dopo l'accensione con le telecamere richieste subito, chiavetta riconosciuta anche quando Android non la elenca, invio remoto con interruttore generale, auto trasparente pi\u00f9 fedele a passo lentissimo. Nuovo: il registro eventi si salva anche sulla chiavetta (MG4-360\\log, un file per giorno, 14 giorni), mai inviato da solo. Resta una versione sperimentale: leggi le avvertenze."
     },
     "beta": {
-      "versionCode": 27069,
-      "versionName": "2.7.3 beta 8",
-      "file": "releases/Rivela360-v2.7.3-beta8.apk",
-      "sha256": "70015753fa7cbc8fc5b6de98e7d5910c7567dc2197d0b64c8888f21f9a85456a",
-      "size": 13537014,
-      "notes": "2.7.3 beta 8: prova per il firmware SWI173. Le viste 360\u00b0 e 3D usano anche la calibrazione delle telecamere presente su quel firmware (non ancora provata in auto); se non \u00e8 utilizzabile, un avviso sostituisce lo schermo nero. Per gli altri firmware non cambia nulla rispetto alla beta 7. Versione sperimentale: controllare sempre intorno all'auto."
+      "versionCode": 27070,
+      "versionName": "2.7.3 beta 9",
+      "file": "releases/Rivela360-v2.7.3-beta9.apk",
+      "sha256": "98cd7b4f3f5bcddd4719358b4fe3c57c02e72c9abeace682df83b0b65d34975b",
+      "size": 13545206,
+      "notes": "2.7.3 beta 9: solo per il firmware SWI173, novit\u00e0 spenta di serie: retromarcia, freccia e tasto stella (se assegnato alla vista 360\u00b0) aprono Rivela al posto della 360 di serie (Impostazioni \u203a Apertura e chiusura). Mai provata in auto: provarla prima da fermi. Su SWI173 le linee guida non seguono ancora il volante. Viste 360\u00b0 e 3D su SWI173 confermate da un tester. Per gli altri firmware non cambia nulla. Versione sperimentale: controllare sempre intorno all'auto."
     }
   }
 }
