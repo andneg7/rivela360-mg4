@@ -6,7 +6,7 @@
       "file": "releases/Rivela360-v2.7.3-beta7.apk",
       "sha256": "cde8035ce85896d609cce26dfc8ac55f0b37c592ac2d7d90ed01d4cc3594e8f9",
       "size": 13532918,
-      "notes": "TEST: 2.7.3 beta 7 (27068): Ripercorri e Novit\u00e0 tradotti anche in tedesco, spagnolo, francese e ceco"
+      "notes": "2.7.3 beta 7: tre novit\u00e0, tutte spente di serie: \u00abRipercorri all'indietro\u00bb (percorso fatto e volante animato sulla telecamera posteriore, ora in tutte e 6 le lingue), angolo cieco sul quadro strumenti con la freccia, distanze in cm dentro i riquadri dei sensori. Prima R con la 360 di serie gi\u00e0 accesa: la rete di sicurezza scatta prima. Versione sperimentale: controllare sempre intorno all'auto."
     }
   }
 }
