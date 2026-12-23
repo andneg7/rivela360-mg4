@@ -10,12 +10,12 @@
       "notes": "2.7.2 stabile: prima versione stabile dopo la serie 2.7.1 beta. Raccoglie tutte le novit\u00e0 dalla beta 1 alla beta 5: Sentinella con riconoscimento delle persone e dei veicoli, avvisi sul telefono con Telegram e ntfy (foto delle 4 telecamere), rilevamento urti, attesa prima degli avvisi, prima R dopo l'accensione con le telecamere richieste subito, chiavetta riconosciuta anche quando Android non la elenca, invio remoto con interruttore generale, auto trasparente pi\u00f9 fedele a passo lentissimo. Nuovo: il registro eventi si salva anche sulla chiavetta (MG4-360\\log, un file per giorno, 14 giorni), mai inviato da solo. Resta una versione sperimentale: leggi le avvertenze."
     },
     "beta": {
-      "versionCode": 27068,
-      "versionName": "2.7.3 beta 7",
-      "file": "releases/Rivela360-v2.7.3-beta7.apk",
-      "sha256": "3dbb6e2c47120251f17c0ec759b120c8de37b8bf47d276525e8403ce1b46a74c",
-      "size": 13532918,
-      "notes": "2.7.3 beta 7: tre novit\u00e0, tutte spente di serie: \u00abRipercorri all'indietro\u00bb (percorso fatto e volante animato sulla telecamera posteriore, ora in tutte e 6 le lingue), angolo cieco sul quadro strumenti con la freccia, distanze in cm dentro i riquadri dei sensori. Prima R con la 360 di serie gi\u00e0 accesa: la rete di sicurezza scatta prima. Versione sperimentale: controllare sempre intorno all'auto."
+      "versionCode": 27069,
+      "versionName": "2.7.3 beta 8",
+      "file": "releases/Rivela360-v2.7.3-beta8.apk",
+      "sha256": "70015753fa7cbc8fc5b6de98e7d5910c7567dc2197d0b64c8888f21f9a85456a",
+      "size": 13537014,
+      "notes": "2.7.3 beta 8: prova per il firmware SWI173. Le viste 360\u00b0 e 3D usano anche la calibrazione delle telecamere presente su quel firmware (non ancora provata in auto); se non \u00e8 utilizzabile, un avviso sostituisce lo schermo nero. Per gli altri firmware non cambia nulla rispetto alla beta 7. Versione sperimentale: controllare sempre intorno all'auto."
     }
   }
 }
