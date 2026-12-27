@@ -10,12 +10,12 @@
       "notes": "2.7.2 stabile: prima versione stabile dopo la serie 2.7.1 beta. Raccoglie tutte le novit\u00e0 dalla beta 1 alla beta 5: Sentinella con riconoscimento delle persone e dei veicoli, avvisi sul telefono con Telegram e ntfy (foto delle 4 telecamere), rilevamento urti, attesa prima degli avvisi, prima R dopo l'accensione con le telecamere richieste subito, chiavetta riconosciuta anche quando Android non la elenca, invio remoto con interruttore generale, auto trasparente pi\u00f9 fedele a passo lentissimo. Nuovo: il registro eventi si salva anche sulla chiavetta (MG4-360\\log, un file per giorno, 14 giorni), mai inviato da solo. Resta una versione sperimentale: leggi le avvertenze."
     },
     "beta": {
-      "versionCode": 27071,
-      "versionName": "2.7.3 beta 10",
-      "file": "releases/Rivela360-v2.7.3-beta10.apk",
-      "sha256": "90f46305c88c6bf793c6a4620d2b7466cb4f31b80b9412edc5e027959b72a719",
-      "size": 13549302,
-      "notes": "2.7.3 beta 10: solo per il firmware SWI173. Le linee guida seguono il volante (mai provato in auto: verificarne il verso da fermi). Il tasto stella, premuto di nuovo, chiude Rivela. In retromarcia l'immagine dovrebbe arrivare prima. Rivela attende 0,3 s prima di chiedere alla 360 di serie di chiudersi, per evitare un suo blocco. L'apertura automatica resta spenta di serie (Impostazioni \u203a Apertura e chiusura). Per gli altri firmware non cambia nulla. Versione sperimentale: controllare sempre intorno all'auto."
+      "versionCode": 27072,
+      "versionName": "2.7.3 beta 11",
+      "file": "releases/Rivela360-v2.7.3-beta11.apk",
+      "sha256": "f59b598b48d03972d457a42038e1ec13f3e975af3a93bd14a999182bd82f2d8b",
+      "size": 13578040,
+      "notes": "2.7.3 beta 11. Per tutti, spenta di serie: in retromarcia solo la telecamera posteriore (Impostazioni \u203a Retromarcia). Nuova \u00abCorrezione manuale delle telecamere\u00bb per allineare una telecamera spostata nella vista 360\u00b0 (Impostazioni \u203a Vista 360\u00b0), solo da fermi in P. Per il firmware SWI173: meno attesa prima che Rivela si apra con la freccia e in retromarcia. Nuova voce, spenta di serie: \u00abLa stella apre Rivela\u00bb, con un servizio di accessibilit\u00e0 che trattiene solo la stella scelta (Impostazioni \u203a Apertura e chiusura). Ora mostra anche i sensori di parcheggio posteriori. Mai provato in auto: provare prima da fermi. La 360 di serie resta come riserva e in retromarcia pu\u00f2 ancora comparire per un momento. Versione sperimentale: controllare sempre intorno all'auto."
     }
   }
 }
