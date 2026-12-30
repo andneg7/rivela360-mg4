@@ -1,0 +1,12 @@
+{
+  "channels": {
+    "test": {
+      "versionCode": 27074,
+      "versionName": "2.7.3 beta 13",
+      "file": "releases/Rivela360-v2.7.3-beta13.apk",
+      "sha256": "9f7eed4c6a86d46bb339304f2d0e29a452a2a3d1e6114d061956f5ee471aad8d",
+      "size": 13627192,
+      "notes": "TEST: 2.7.3 beta 13: ruote anteriori e posteriori in grande con due icone sull'auto, scelta del lato della vista dall'alto per la guida a destra. Mai provate in auto"
+    }
+  }
+}
